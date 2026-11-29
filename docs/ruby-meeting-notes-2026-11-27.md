@@ -133,7 +133,7 @@ Solid colour, one big JELANI script down the leg, small embroidered detail, cont
 Asymmetric / split leg. One leg (or a full-length panel down one leg): charcoal grey plaid with white / silver lines. Other leg: solid white, ivory or yellow. Big red embroidered patch somewhere (Andy Irons-style, but our own JELANI symbol and twist, not his). Could merge with Option 2 (plaid panel) if Ruby needs to cut options.
 
 ## Nat's feedback on Ruby's design deck (29 Nov)
-- **Scout in plum:** adore both versions. Tassel placement 2. Lulu's idea: detachable tassel string (on for festivals, off for tanning); at the right length it could double as a little belt. Ask Ruby if doable (hardware/loop question for Elaine).
+- **Scout in plum:** adore both versions. Tassel placement 2. Lulu's idea (just something to think about): a detachable tassel, or something that turns into a belt you could wear at a festival.
 - **Scout in chartreuse + beads:** option 3 is the standout (beads scattered across the straps, little stars, mixed shapes). Also love the water drop, beaded back and front-tie option.
 - **Micro:** bamboo reference bottoms for block colours. Camo and green snakeskin approved as another style. Busy prints get block-colour tie sides. Plaid micro: tie-side bottoms with a brown strap. Option 2 print + technique is the favourite, with metallic dark red straps; could also work on a short like the Frankies ref, with the pattern changing direction. Love micro + lace.
 - **Halter + mini short:** love the grey (TBC) with the JELANI rubber patch. Plum as a core colour too.
