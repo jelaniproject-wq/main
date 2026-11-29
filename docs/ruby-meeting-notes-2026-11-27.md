@@ -138,3 +138,4 @@ Asymmetric / split leg. One leg (or a full-length panel down one leg): charcoal 
 - **Micro:** bamboo reference bottoms for block colours. Camo and green snakeskin approved as another style. Busy prints get block-colour tie sides. Plaid micro: tie-side bottoms with a brown strap. Option 2 print + technique is the favourite, with metallic dark red straps; could also work on a short like the Frankies ref, with the pattern changing direction. Love micro + lace.
 - **Halter + mini short:** love the grey (TBC) with the JELANI rubber patch. Plum as a core colour too.
 - **Bandeau + short:** love it.
+- **Ruby's reply (29 Nov):** style numbers confirmed; she'll apply them when the tech packs are set up. Revised sketches sent via WeTransfer. She's happy to run through everything this week. Nat replied with the feedback above.
