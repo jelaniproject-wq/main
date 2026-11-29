@@ -111,3 +111,4 @@ Rough measurements read off eBay listing photos (approximate, to confirm with Ru
 
 ### Idea: plaid + Flowers In The Jungle hibiscus (29 Nov)
 Ref: Billabong plaid with faded tonal hibiscus/palm silhouettes layered under the plaid, plus an appliqué script logo (docs/ruby-refs/boardies-plaid-hibiscus-overlay.webp). Idea: layer the FITJ hibiscus, faded and tonal, under/over the Micro plaid. Could be the boardie Option 2 panel print, and links the FITJ rework (Icy print 8) with the plaid (Icy priority 2). Not yet added to Icy's deck.
+- Styling ref for Option 2 + bandeau (docs/ruby-refs/boardies-opt2-bandeau-styling.jpg): solid yoke at top, white piping, plaid lower legs, tonal embroidered script on the leg, worn low on the hips and oversized with the bandeau.
