@@ -113,3 +113,10 @@ Source: docs/financial-plan-2026-10-28.md and docs/2027-vision-roadmap.md on bra
 - Block 2: **from April, capped at 50 hrs**, for the collection launching before Black Friday.
 - Asks: book in blocks and work in bursts, check in before any week goes over 8 hrs, regular hours updates, whether rates include GST, how pattern making works, confidentiality (BB). Sales-share idea left out (on hold per Finance).
 - **Update 17 Nov:** Block 2 is no longer committed. Jelani will revisit it in March, after a finance review (Capital payoff, Collection 1 stock paid). The message now asks for $100/hr on Block 1, given the likely bigger block later.
+
+## Tax checklist for paying Ruby (29 Nov 2026, general info, confirm with accountant)
+- Get Ruby's ABN and check it on ABN Lookup. No ABN on an invoice = must withhold 47%.
+- GST: ask if she's registered (asked 17 Nov, unanswered). If yes, rates are +10% and her tax invoice lets JELANI claim the GST back (if JELANI is GST-registered).
+- Super: an individual paid by the hour mainly for her own labour can count as an employee for super purposes, even with an ABN. Check with the ATO employee/contractor decision tool or the accountant. Current rate 12%.
+- Keep every tax invoice and her hours log. Design fees are a normal business expense.
+- TPAR reporting doesn't apply (fashion design isn't a listed industry). A future sales-share/royalty would need its own advice.
