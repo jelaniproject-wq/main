@@ -118,3 +118,12 @@ Solid base with all-over-ish graffiti scribble logos, splatter dots and layered 
 
 ### Boardies Option 4: the basic (29 Nov)
 Solid colour, one big JELANI script down the leg, small embroidered detail, contrast inner/binding (e.g. black with red inside), cargo pocket, white contrast topstitching. Simplest and cheapest to make; easy core style in a few colours. Ref: docs/ruby-refs/boardies-opt4-basic-logo-black.jpg.
+
+### Lessons from Jelani's previous boardies (customer feedback, 29 Nov)
+| Problem | Fix to spec |
+|---|---|
+| Fabric too thin | Heavier boardshort fabric (4-way stretch or classic woven poly/microfibre, ask for GSM options), opaque when wet |
+| Drawstring fell out in the wash | Drawcord bar-tacked/stitched at the centre back so it can't pull through; knotted or tipped (aglet/heat-sealed) ends |
+| Velcro not strong enough | Lace-up fly with grommets/eyelets as the main closure; if velcro used, heavy-duty hook-and-loop, wider strip |
+| Not long enough | Old-school knee length (~22–23" outseam on vintage refs), graded by size |
+| Too tight | Wider, relaxed straight leg and roomier seat/thigh; fit sample on a real male and female body before sign-off |
