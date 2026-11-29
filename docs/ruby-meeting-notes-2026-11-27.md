@@ -128,3 +128,6 @@ Solid colour, one big JELANI script down the leg, small embroidered detail, cont
 | Not long enough | Old-school knee length (~22–23" outseam on vintage refs), graded by size |
 | Pockets not deep enough | Deeper pockets that fit a phone (min. ~18–20 cm deep), mesh/drainage, flap + secure closure on the cargo pocket |
 | Too tight | Wider, relaxed straight leg and roomier seat/thigh; fit sample on a real male and female body before sign-off |
+
+### Boardies Option 5: split-leg (29 Nov)
+Asymmetric / split leg. One leg (or a full-length panel down one leg): charcoal grey plaid with white / silver lines. Other leg: solid white, ivory or yellow. Big red embroidered patch somewhere (Andy Irons-style, but our own JELANI symbol and twist, not his). Could merge with Option 2 (plaid panel) if Ruby needs to cut options.
