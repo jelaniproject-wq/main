@@ -9,6 +9,8 @@ Add one line per listing: what we like about it + which option it's for. Note th
 | 2 | https://www.ebay.com.au/itm/860130899349 | | | |
 | 3 | https://www.ebay.com.au/itm/800802409034 | | | |
 | 4 | https://www.ebay.com.au/itm/860117502697 | | | |
+| 5 | https://www.ebay.com.au/itm/185989890871 | | | |
+| 6 | https://www.ebay.com.au/itm/128205382007 | | | |
 
 ## What to check when the reference shorts arrive
 - Length (waistband top to hem) and leg opening, laid flat
