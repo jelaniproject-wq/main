@@ -13,6 +13,16 @@ Add one line per listing: what we like about it + which option it's for. Note th
 | 6 | https://www.ebay.com.au/itm/128205382007 | | | |
 | 7 | https://www.ebay.com.au/itm/168808810017 | | | |
 | 8 | https://www.ebay.com.au/itm/407343835275 | | | |
+| 9 | https://www.ebay.com.au/itm/168656450199 | | | |
+| 10 | https://www.ebay.com.au/itm/147701305242 | | | |
+| 11 | https://www.ebay.com.au/itm/407098604180 | | | |
+| 12 | https://www.ebay.com.au/itm/128203377516 | | | |
+| 13 | https://www.ebay.com.au/itm/366661461975 | | | |
+| 14 | https://www.ebay.com.au/itm/287561652392 | | | |
+| 15 | https://www.ebay.com.au/itm/287523117404 | | | |
+| 16 | https://www.ebay.com.au/itm/366788501071 | | | |
+| 17 | https://au.pinterest.com/pin/1041105638883253716/ (Pinterest) | | | n/a |
+| 18 | https://au.pinterest.com/pin/666814288620219595/ (Pinterest) | | | n/a |
 
 ## What to check when the reference shorts arrive
 - Length (waistband top to hem) and leg opening, laid flat
