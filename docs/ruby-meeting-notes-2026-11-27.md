@@ -126,4 +126,5 @@ Solid colour, one big JELANI script down the leg, small embroidered detail, cont
 | Drawstring fell out in the wash | Drawcord bar-tacked/stitched at the centre back so it can't pull through; knotted or tipped (aglet/heat-sealed) ends |
 | Velcro not strong enough | Lace-up fly with grommets/eyelets as the main closure; if velcro used, heavy-duty hook-and-loop, wider strip |
 | Not long enough | Old-school knee length (~22–23" outseam on vintage refs), graded by size |
+| Pockets not deep enough | Deeper pockets that fit a phone (min. ~18–20 cm deep), mesh/drainage, flap + secure closure on the cargo pocket |
 | Too tight | Wider, relaxed straight leg and roomier seat/thigh; fit sample on a real male and female body before sign-off |
