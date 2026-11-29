@@ -47,7 +47,10 @@ Never tell the user something isn't on the list without checking all three.
 - Story / mission: Natalia had the idea (her "epiphany") and started working on JELANI in 2020; it launched in June 2021. Say "six years ago it started" for the origin, "five years building/running" for the business. Built around connection, community and creativity.
 - Voice & tone (words we use / never use):
 - Target customer:
-- Visual style:
+- Visual style: ALWAYS follow `docs/brand/Brand_guidelines_jelani_the_label.pdf` (not the Canva Brand Kit or the old rebrand deck).
+  - Fonts: **Neue Haas Grotesk** for everything (headings bold, tight tracking; body light). Free fallback: **Inter**. Accent: **Reenie Beanie** (handwritten), sparingly.
+  - Colours: Off-Cream `#FCFAF0` · Rust Brown `#B23D2E` (hero) · Olive `#8C8532` · Dusty Blue `#A3B0D4` · Blush Pink `#F9DFE4` (text on dark/imagery, logo) · Soft Yellow `#F6DE7C` · Sage Beige `#BCC49E`.
+  - Instagram grid: full-bleed candid photos, minimal text. Logo = script "jelani" wordmark file, never retyped.
 
 ## Products (TODO)
 - Core categories & hero products:
