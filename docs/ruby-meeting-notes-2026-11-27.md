@@ -108,3 +108,6 @@ Plaid boardie that pairs with the bandeau. Plaid used in panels, not all over. M
 ### Boardies fit (29 Nov)
 Old-school knee-slapper fit, esp. Andy Irons-era Billabong: long (sits at or just below the knee), wide straight leg, flat front with lace-up fly, contrast topstitching, side panels.
 Rough measurements read off eBay listing photos (approximate, to confirm with Ruby): outseam / length ~22–23" (56–58 cm); navy plaid pair measures ~18–19" flat across (waist/hip, size dependent). Refs: docs/ruby-refs/boardies-fit-*.
+
+### Idea: plaid + Flowers In The Jungle hibiscus (29 Nov)
+Ref: Billabong plaid with faded tonal hibiscus/palm silhouettes layered under the plaid, plus an appliqué script logo (docs/ruby-refs/boardies-plaid-hibiscus-overlay.webp). Idea: layer the FITJ hibiscus, faded and tonal, under/over the Micro plaid. Could be the boardie Option 2 panel print, and links the FITJ rework (Icy print 8) with the plaid (Icy priority 2). Not yet added to Icy's deck.
