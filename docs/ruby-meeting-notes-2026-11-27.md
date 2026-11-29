@@ -112,3 +112,9 @@ Rough measurements read off eBay listing photos (approximate, to confirm with Ru
 ### Idea: plaid + Flowers In The Jungle hibiscus (29 Nov)
 Ref: Billabong plaid with faded tonal hibiscus/palm silhouettes layered under the plaid, plus an appliqué script logo (docs/ruby-refs/boardies-plaid-hibiscus-overlay.webp). Idea: layer the FITJ hibiscus, faded and tonal, under/over the Micro plaid. Could be the boardie Option 2 panel print, and links the FITJ rework (Icy print 8) with the plaid (Icy priority 2). Not yet added to Icy's deck.
 - Styling ref for Option 2 + bandeau (docs/ruby-refs/boardies-opt2-bandeau-styling.jpg): solid yoke at top, white piping, plaid lower legs, tonal embroidered script on the leg, worn low on the hips and oversized with the bandeau.
+
+### Boardies Option 3: graffiti / scribble (29 Nov)
+Solid base with all-over-ish graffiti scribble logos, splatter dots and layered script, concentrated on one leg/hip. JELANI version: handwritten JELANI scribbles + brand words (e.g. "side quests", "slowly", "come back to yourself"). Refs: docs/ruby-refs/boardies-opt3-*.
+
+### Boardies Option 4: the basic (29 Nov)
+Solid colour, one big JELANI script down the leg, small embroidered detail, contrast inner/binding (e.g. black with red inside), cargo pocket, white contrast topstitching. Simplest and cheapest to make; easy core style in a few colours. Ref: docs/ruby-refs/boardies-opt4-basic-logo-black.jpg.
