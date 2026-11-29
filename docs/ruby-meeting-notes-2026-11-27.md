@@ -1,0 +1,79 @@
+# Meeting with Ruby: notes and actions (late Nov 2026)
+
+Organised from Jelani's notes. Wording stays close to the original. **[?]** marks anything to confirm.
+
+## Colour references
+- **Core palette:** plum + chartreuse. Yellow could also work.
+- **N130:** the strap colour on the Icy bikini (a supplier colour code [?])
+- **Plan B for the Micro:** oxblood red, **Pantone 19-1524 TCX** (the strap colour on the Iris)
+- Get a **Pantone book**.
+
+## Decisions by style
+
+### Scout (no redesign: fabric + colour only)
+- Get **stock colour cards** for the red/blue bikini fabric, to find a **dark plum**.
+- Get **stock colour cards** for the pink top fabric.
+- **Sample Scout in the pink fabric base, in chartreuse and in plum.** Lining in the same quality as the main fabric.
+- The pink bikini fabric (CMNTY GRDN reference) needs **a little more weight in the lining**.
+
+### Block bikinis (Ruby + Nat)
+- Ruby to mock up ideas in **plum and chartreuse** (yellow could also work).
+- **Tassel on the strap.**
+- **Silver abstract beads on the plum bikini.**
+
+### Micro
+- Block colour: **N130**. Plan B: **oxblood 19-1524 TCX**.
+- A **fine stripe** print, similar to the Sir reference [?]. Ideas: khaki base with a yellow stripe and a grey strap; **ivory and yellow with a grey strap**; possibly a touch of black.
+- Inspiration: the tent photos and the Strawberry Fields photos.
+
+### Halter + shorts
+- Send the factory the items we're copying.
+- **Zig-zag finish** from the reference halter. Use the same finishing workmanship on the shorts.
+- **Jelly JELANI tag.**
+- **Remove the belt loops** from the shorts.
+- Colours: **plum, and a plum + chartreuse stripe**.
+- **With a tie.**
+- **Chartreuse bead on the halter top.**
+
+### Bandeau
+- Boardshorts/shorts to go with the bandeau top [? "Boards"].
+- Ask Elaine about unique techniques for a bandeau.
+
+## Ask Elaine (factory)
+1. **Bulk order the blue and red bikini.** Add a **stamp label inside** in the darker red Pantone from the outside pattern.
+2. **Pink bikini base:** does it take printing well? Any examples?
+3. **Dyeing MOQ?**
+4. **Print MOQ?**
+5. **Stock colour books** of other soft, buttery lycra fabrics. **Must be recycled.**
+6. **Source silver abstract beads**, silver nickel, two sizes: about **1.2 cm x 1 cm** and **2 cm x 1.2 cm** [? confirm sizes].
+7. **Fabric strike-off** of Flowers In The Jungle on the new fabrics.
+8. Jelani to send Elaine **all sizes of the Romi/Darcy cut**.
+9. Can she help make a **rubber JELANI logo**?
+10. Any **unique techniques for a bandeau top**?
+11. Send **brass/nickel toggles**, circle or oval.
+12. Send a **woven elastic**.
+13. **Stock colour cards** for the red/blue fabric (to find a dark plum) and the pink top fabric.
+14. **Sample Scout** in the pink fabric base in chartreuse and plum, with lining in the same quality as the main.
+15. **Pink fabric lining:** a little more weight.
+
+## Brief for Icy (prints)
+1. **Feathers**
+2. **An animal print**
+3. **Plum + chartreuse check or plaid**
+4. **Lace-effect print:** dark plum base with chartreuse lace over the top, like a lace overlay. Need a lace reference.
+5. **Fine stripe:** simple, for the Micro bikini.
+6. **Flowers In The Jungle update:** a stripe version.
+7. **Rework the yellow pattern:** too much blank space. Add more of the square smudge artwork and turn the squares into smudgy flowers. Keep the gold, black and red. Shift the yellow base ~10% greener. Better lining. Maybe black contrast straps. "So much potential."
+8. **Plum flowers from the inspo pic, in yellow:** add white texture or details to the yellow. Base could be a stripe in N130, brown or ivory.
+
+## Follow-up ideas from texts with Ruby (28 Nov)
+- **Lace overlay print: reference found.** A black lace bikini with nude lace panels. The ask: a dark plum solid base with a chartreuse or yellow lace print on top, so it looks like a lace overlay but is only a print.
+- **Plaid in the Micro:** Jelani's brown/blue/beige plaid as a **micro top + micro string brief**. Ruby loves it and will CAD it with her other CADs for review.
+- **Velvet burnout:** Ruby says the technique "performs really well, girls love it". Idea: **the plum flower in velvet burnout on chartreuse**, or a print combined with burnout. Ask Elaine whether it's possible on recycled swim fabric. Ruby's other supplier does burnouts.
+- **Asymmetric cups:** one cup in print, the other with a single motif (embellished, like the pink floral and crystal reference). Ruby to mock up.
+- **Vinted bag** (gold handles, magenta/plum fabric) as colour/texture inspiration. Send it to Ruby. She wants any inspo "whenever".
+- Ruby is finding a print reference for Jelani (no rush).
+
+## Other actions
+- **Send Ruby the tech packs**, and file the new ones she sent. They aren't in Gmail, so they must be in texts or Dropbox.
+- **Cafe Roma party:** actions still to list (details not in these notes).
