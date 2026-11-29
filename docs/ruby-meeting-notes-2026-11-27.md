@@ -89,3 +89,12 @@ Organised from Jelani's notes. Wording stays close to the original. **[?]** mark
 
 ## Style numbers (agreed 29 Nov)
 Format: JL + launch year + type (T top, B bottom, O one-piece, A apparel, X accessory) + number + colour code (e.g. JL26-T01-IRS = Scout Top in iris). A style keeps its number for life; new colourways get a new colour code. Full list in the Canva doc "JELANI Style Numbers".
+
+## Boardshorts direction (29 Nov, from Nat's refs)
+Vintage early-2000s surf boardies (Billabong / Quiksilver feel), worn by the Jelani girl. Refs in docs/ruby-refs/boardies-*.
+- Longer, loose, knee-length boardshort shape, not a mini short
+- Lace-up / drawcord fly, flat waistband
+- Big graphic side panels and colour blocking (yellow/white/black, navy with white stripe)
+- Plaid option (brown/purple plaid with oversized script logo on the leg + cargo pocket)
+- Washed white with faded palm-style print
+- Oversized JELANI script/logo on the leg as the signature detail
