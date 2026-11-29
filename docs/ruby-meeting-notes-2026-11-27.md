@@ -140,3 +140,4 @@ Asymmetric / split leg. One leg (or a full-length panel down one leg): charcoal 
 - **Bandeau + short:** love it.
 - **Ruby's reply (29 Nov):** style numbers confirmed; she'll apply them when the tech packs are set up. Revised sketches sent via WeTransfer. She's happy to run through everything this week. Nat replied with the feedback above.
 - **29 Nov:** Icy deck: feathers now a velvet burnout (6); new print 10 (plum + gold palm velvet burnout, from the Vinted bag); animal print ref added (blue scattered). Elaine deck: metallic photo added, tassel clasp + boardies eyelets/drawcord (slide 9), boardies fabric + raised embroidery (slide 11). Cover messages to Elaine and Icy drafted.
+- **29 Nov:** Asked Elaine (in the cover email) whether there's a remaining balance/credit from the last paid sample round, to put towards the new samples. Follow up on her answer.
