@@ -1,0 +1,62 @@
+# Cutting dental days: what can I afford? (draft 29 Nov 2026, decide mid-Dec)
+
+Status: **first pass with estimates**. Numbers marked (est.) need Jelani's real figures. Decision after the Icy launch (9–10 Dec) and December sales; talk to Kath before Christmas. Rule: no new Shopify Capital to pay a wage.
+
+## 1. Personal costs per month (budget, from ING Jul–Sep 2026 + agreed caps)
+| Item | Per month |
+|---|---|
+| Rent ($425/wk to Daniel) | $1,842 |
+| Groceries | ~$430 |
+| Coffee (kept) | ~$300 |
+| Going out, eating out, Uber Eats (cap $200/wk) | ~$870 |
+| Transport (no car) | ~$420 |
+| Health & fitness (psychology, gym, pharmacy) | ~$375 |
+| Beauty, clothes | ~$370 |
+| Gifts, family, splitting | ~$150 |
+| Subscriptions | ~$75 |
+| Energy / internet / insurance (est.) | ~$100 |
+| Phone | $0 (on the business) |
+| **Total** | **~$4,930** (actual Jul–Sep spend was ~$5,700) |
+
+## 2. Debts
+| Debt | Left | Paid by | Plan |
+|---|---|---|---|
+| Daniel | $2,000 | Business (Icy sales) | Before his December holiday |
+| Amex | ~$15,000 (28 Oct; confirm) | Business (so far) | ~$1,000–2,000/month from Jan |
+| Shopify Capital | ~$0–300 (est.: ~$2,050 on 27 Nov, BF payouts take 17%) | Business, automatic | Likely done early Dec |
+| Restock shipping | US$446 (~A$690 est.) | Business | Before it ships |
+
+## 3. Savings
+Previous plan: ~$350/week (Europe ~$230, weddings ~$80, buffer ~$40) ≈ $1,520/month. Austria trips (March + European summer) need new numbers. ADHD appointment ~$900.
+
+## 4. Take-home pay (est. from ING salary ~$5,660/month at 9 days; 2026–27 tax rates, excl. super)
+| Pattern | Days/fortnight | Take-home / month (est.) | Change |
+|---|---|---|---|
+| Now (5/4) | 9 | ~$5,660 | – |
+| 4/3 | 7 | ~$4,650 | −$1,010 |
+| 3/3 | 6 | ~$4,100 | −$1,560 |
+Lower income pays a lower tax rate, so each day dropped costs a bit less than 1/9 of pay.
+
+## 5. Jelani profit (est.)
+Dec 2025 – Nov 2026 (Nov to the 29th): 1,167 orders, **$115.1k net sales**, 2,428 units.
+| | 12 months |
+|---|---|
+| Net sales | $115,100 |
+| Stock (~2,430 units × ~$14, incl. collab units) | −$34,000 |
+| Payment fees (~3%) | −$3,500 |
+| Meta | ~−$20,000 |
+| Other running costs (contractors, software, duties, accountant, packaging; ANZ Apr–Sep ~$2,150/month) | −$25,800 |
+| **Profit before tax and debt** | **~$31,800/yr ≈ $2,650/month** |
+Range: ~$1,700/month in stockout months (ANZ Apr–Sep) to ~$5,000+ in months like Nov 2026 ($23.5k net sales). Black Friday 2026 (20–29 Nov): $10.9k net sales. Restock YE368 paid US$2,917.75 (+US$446 shipping) is already counted in stock cost above.
+
+## 6. Can Jelani pay a wage? (est.)
+~$2,650/month profit has to cover the Amex (~$1,000–1,500), growing the stock fund (Collection 1 ~$7k by March) and tax. That leaves **~$0–500/month** for a wage until the Amex is cleared, more in strong months.
+
+## First-pass answer
+- Covering costs only (~$4,930) needs **~8 days/fortnight**; costs + $350/wk savings needs **more than today's 9 days**. Dropping days only works if the business pays the gap or savings are cut.
+- **4/3 is possible from ~Feb 2027** if: Capital and Daniel are done, December sales are strong, and Jelani pays ~$500/month with savings trimmed to ~$230/wk. **3/3 is not safe yet**.
+- **Stay permanent part-time**: paid leave (pro rata) for the Austria trips, sick leave, and stable income for any loan application. Casual's 25% loading only matches leave if hours are guaranteed and the loading is saved.
+- To drop to 3/3: the business needs to pay ~$1,500/month reliably (≈ $12–13k net sales/month average with the Amex nearly cleared). To leave: ~$6,000/month take-home needs roughly $25–30k net sales/month at today's margin.
+
+## Numbers needed from Jelani
+See the chat on 29 Nov.
