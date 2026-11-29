@@ -104,3 +104,7 @@ Light base short (white / butter / cream) with painted, faded or smudged artwork
 
 ### Boardies Option 2 (29 Nov)
 Plaid boardie that pairs with the bandeau. Plaid used in panels, not all over. Muted, tonal plaid in petrol / slate / plum so it reads almost like camo, with small splashes of yellow or green. Details from refs: embroidered tonal script logo on the leg, woven badge patch at the hem, cargo/flap pocket, lace-up fly, contrast inner binding (e.g. orange). Refs: docs/ruby-refs/boardies-opt2-*.
+
+### Boardies fit (29 Nov)
+Old-school knee-slapper fit, esp. Andy Irons-era Billabong: long (sits at or just below the knee), wide straight leg, flat front with lace-up fly, contrast topstitching, side panels.
+Rough measurements read off eBay listing photos (approximate, to confirm with Ruby): outseam / length ~22–23" (56–58 cm); navy plaid pair measures ~18–19" flat across (waist/hip, size dependent). Refs: docs/ruby-refs/boardies-fit-*.
