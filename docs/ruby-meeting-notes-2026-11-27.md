@@ -91,7 +91,7 @@ Organised from Jelani's notes. Wording stays close to the original. **[?]** mark
 Format: JL + launch year + type (T top, B bottom, O one-piece, A apparel, X accessory) + number + colour code (e.g. JL26-T01-IRS = Scout Top in iris). A style keeps its number for life; new colourways get a new colour code. Full list in the Canva doc "JELANI Style Numbers".
 
 ## Boardshorts direction (29 Nov, from Nat's refs)
-For the JELANI man, can be unisex. Old-school knee-slapper boardies, Billabong surf culture vibe (early 2000s). Pinterest board: https://pin.it/BA1OslmPw. Refs in docs/ruby-refs/boardies-*.
+Unisex boardies that pair with the bandeau top (girls wear them with the bandeau; the JELANI man wears them too). Old-school knee-slapper boardies, Billabong surf culture vibe (early 2000s). Pinterest board: https://pin.it/BA1OslmPw. Refs in docs/ruby-refs/boardies-*.
 - Longer, loose, knee-length boardshort shape, not a mini short
 - Lace-up / drawcord fly, flat waistband
 - Big graphic side panels and colour blocking (yellow/white/black, navy with white stripe)
