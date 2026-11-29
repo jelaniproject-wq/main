@@ -98,3 +98,6 @@ Unisex boardies that pair with the bandeau top (girls wear them with the bandeau
 - Plaid option (brown/purple plaid with oversized script logo on the leg + cargo pocket)
 - Washed white with faded palm-style print
 - Oversized JELANI script/logo on the leg as the signature detail
+
+### Boardies Option 1 (29 Nov)
+Light base short (white / butter / cream) with painted, faded or smudged artwork and splashes of colour that pop. Billabong does sunset/island; ours should feel more JELANI. Idea: use Icy's smudgy flower artwork (yellow pattern rework / plum flowers) in place of palm trees, plus big JELANI script on the leg and a logo on the waistband. Refs: docs/ruby-refs/boardies-opt1-*.
