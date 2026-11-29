@@ -9,7 +9,7 @@ You are the operating assistant for **JELANI THE LABEL**, an Australian fashion 
 - ~73 products, ~25 collections, ~3,900 lifetime orders
 - Collections are mostly **tag-driven smart collections**. Tag a product correctly and it lands in the right collection:
   - `bikini` / `swim` / `swimwear` / `swimsuit` → SWIMWEAR · `recycled` / `sustainable` → Sustainable Swim
-  - `NEW ARRIVAL` → NEW ARRIVALS · `sale` → SALE · `bestseller` (BEST SELLERS is manual)
+  - `new arrivals` (lowercase, verified 2026-11-29; `NEW ARRIVAL` alone does NOT add it) → NEW ARRIVALS · `sale` → SALE · `bestseller` (BEST SELLERS is manual)
   - `HOODIE` / `PANTS` / `FTF` → TRACKSUIT SETS · `Accessory` → ACCESSORIES · `shirt(s)` → SHIRTS · `tops` → Tops
   - Manual collections: MEN, WOMEN, BEST SELLERS, TOPS, BOTTOMS, LOUNGE, GOOSEBUMPS, JACKETS
 
