@@ -77,3 +77,15 @@ Organised from Jelani's notes. Wording stays close to the original. **[?]** mark
 ## Other actions
 - **Send Ruby the tech packs**, and file the new ones she sent. They aren't in Gmail, so they must be in texts or Dropbox.
 - **Cafe Roma party:** actions still to list (details not in these notes).
+
+## Ruby's reply to the summary (29 Nov)
+- Scout: 2 tech sketch options in plum, 6 in chartreuse (trim placement). Sent 29 Nov for review.
+- Micro: 5 set options. All string-tie top, with string brief and no-tie brief (younger customers). 2 plain dye, 3 print.
+- Halter + shorts: finishing goes in the tech pack after first proto review. 3 options + 2 extra. Ruby thinks a bead won't read sporty. **Decision (Nat): mock up both the jelly JELANI tag and a rubber cord stopper.** Elaine asked to quote both.
+- Jelly tag: Ruby found an Alibaba supplier (factory could buy in bulk and build into FOB). Agreed to wait for Elaine first.
+- Bandeau + boardies: next week. Odd cups + velvet burnout: after Icy delivers the plum flower print.
+- Pantones: Ruby this week.
+- Scout lining: heavier if possible but same handfeel as the CMNTY GRDN reference; important for coverage for bigger busts. Elaine deck slide 3 updated with this, plus a request for 2–3 lining options (GSM + composition).
+
+## Style numbers (agreed 29 Nov)
+Format: JL + launch year + type (T top, B bottom, O one-piece, A apparel, X accessory) + number + colour code (e.g. JL26-T01-IRS = Scout Top in iris). A style keeps its number for life; new colourways get a new colour code. Full list in the Canva doc "JELANI Style Numbers".
