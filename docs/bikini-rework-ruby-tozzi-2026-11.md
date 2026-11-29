@@ -116,7 +116,7 @@ Source: docs/financial-plan-2026-10-28.md and docs/2027-vision-roadmap.md on bra
 
 ## Tax checklist for paying Ruby (29 Nov 2026, general info, confirm with accountant)
 - Get Ruby's ABN and check it on ABN Lookup. No ABN on an invoice = must withhold 47%.
-- GST: ask if she's registered (asked 17 Nov, unanswered). If yes, rates are +10% and her tax invoice lets JELANI claim the GST back (if JELANI is GST-registered).
+- GST: Ruby is NOT GST-registered (Nat, 29 Nov). Her threshold is $75k turnover across all her clients, not just JELANI. Agree in writing that rates exclude GST and GST is added only if she registers. If yes, rates are +10% and her tax invoice lets JELANI claim the GST back (if JELANI is GST-registered).
 - Super: an individual paid by the hour mainly for her own labour can count as an employee for super purposes, even with an ABN. Check with the ATO employee/contractor decision tool or the accountant. Current rate 12%.
 - Keep every tax invoice and her hours log. Design fees are a normal business expense.
 - TPAR reporting doesn't apply (fashion design isn't a listed industry). A future sales-share/royalty would need its own advice.
