@@ -141,3 +141,13 @@ Asymmetric / split leg. One leg (or a full-length panel down one leg): charcoal 
 - **Ruby's reply (29 Nov):** style numbers confirmed; she'll apply them when the tech packs are set up. Revised sketches sent via WeTransfer. She's happy to run through everything this week. Nat replied with the feedback above.
 - **29 Nov:** Icy deck: feathers now a velvet burnout (6); new print 10 (plum + gold palm velvet burnout, from the Vinted bag); animal print ref added (blue scattered). Elaine deck: metallic photo added, tassel clasp + boardies eyelets/drawcord (slide 9), boardies fabric + raised embroidery (slide 11). Cover messages to Elaine and Icy drafted.
 - **29 Nov:** Asked Elaine (in the cover email) whether there's a remaining balance/credit from the last paid sample round, to put towards the new samples. Follow up on her answer.
+
+## Ruby's development to-do + decisions (30 Nov, handed over from the Task list chat)
+- **Scout:** no black proto; straight to PP sample once plum + chartreuse confirmed as the repeat shape. May need Elaine to lab dip first. Ruby confirms Pantones this week.
+  - Chartreuse x2: (1) removable tassel trim, (2) water-drop trim if Ruby can source it. Ask factory if tassel can be self fabric.
+  - Plum x2: chartreuse lace edge, and silver beads. Source chartreuse lace trim + silver beads/water-drop hardware.
+  - Then tech packs from previous bulk spec → PP.
+- **Micro:** sample in all Icy prints (check, shiny/woven print, lace print, fine stripe). Waiting on Icy + factory fabric/technique answers. Ruby sets up tech packs: string top + no-string bottom; no-string based on snake bottom + Ksubi top. Plain/block-colour micro parked (first proto is plain) [Nat to confirm].
+- **Halter + mini shorts:** one of each, black proto first; colours later if they sell. Ruby doing tech packs this week.
+- **Bandeau:** black proto once elastic + toggles confirmed; Ruby tech pack this week.
+- **Boardies:** Ruby to start sketching and send options.
