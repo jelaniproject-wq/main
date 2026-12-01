@@ -1,0 +1,44 @@
+# Talking points: 12-month review and change in days (for the Kath chat, mid–late Dec 2026)
+
+Saved 1 Dec 2026 at Jelani's request. Use alongside `docs/work-days-decision-2026-11-29.md` (reminder set for Mon 14 Dec to check the numbers first).
+
+## 1. Open with the timing
+- "I've just passed a year here, so I wanted to have a 12-month review alongside the conversation about my days changing next year."
+- "I'd like to treat them as two things: first, a review of my role and rate after a year, and then how that applies to the new days."
+
+## 2. What I've delivered this year
+- "I'm running Dental 99's social end to end: the ideas, filming, editing, planning and scheduling. I'm also making the paid ads for Dental Lounge and SII."
+- "The Harry's run club content was our best-performing content. Compared with our other posts, it got 48% more views, 228% more shares and almost 5 times the comments."
+- "I delivered Black Friday and Cyber Monday across the brands, including last-minute posts and stories."
+- "I did the link-tap analysis that showed what actually drives bookings, and I've added the community, inclusivity, paid and PR thinking to the D99 strategy."
+- "I'm handling a lot of the DMs and comments too, which is really a booking channel."
+
+## 3. How the role has grown
+- "When I was hired, my contract was for organic content, with a videographer assisting me. He left before I started, so from day one I took on the videography myself, and the paid content as well, across all four brands."
+- "Strategy has always been in my job description, but taking on the videography and paid ads meant I haven't had the breathing room to properly work on it."
+- "Now strategy is becoming a bigger focus, plus personal brand strategy and content for Mark and Gamer, on top of everything I already do."
+- "So I'm effectively doing what was planned as two roles, plus paid, and now more strategy. I'm keen to keep doing it. I just want my role and pay to reflect it."
+
+## 4. The change in days
+- "From February I'll go from a 9-day to a 7-day fortnight, about 22% less time."
+- "But the workload is going up: the bigger D99 plan, plus Mark's and Gamer's accounts on top of everything I already do."
+- "So a straight pro rata pay cut doesn't quite match. I'd be doing more work in less time."
+
+## 5. The options
+- "I see three fair ways to handle it:
+  1. My pay drops pro rata, and my workload drops to match. For example, we phase in the founder accounts later, or someone else takes over the Dental Lounge and SII ads completely.
+  2. My day rate goes up to reflect the extra responsibility, so my pay drops by less than 22%.
+  3. My pay stays the same, even though I'm working fewer days, because the workload isn't going down. It's going up."
+- "I'm open to any of these. I just want the work and the pay to line up."
+
+## 6. Close
+- "Could we agree the new rate and what my role covers before February, and put it in writing?"
+- "I really enjoy working here and want to keep building this. I just want to make sure it's set up so I can do it well."
+
+## Before the conversation
+- Know your numbers. Work out your current day rate (salary divided by days worked). Decide what day rate you'd ask for, and the lowest you'd accept.
+- Check your contract for the exact wording on your role and the videographer, so you can point to it if needed.
+- Check your contract for anything on reviews, hours or pay.
+- After you lay out the options, stop and give Kath room to respond.
+- If she can't agree straight away, ask when you'll have an answer, so it's settled before February.
+- Preferred day off: **Wednesday** (flexible; ask what suits the practice). See the work-days doc.

@@ -66,3 +66,5 @@ See the chat on 29 Nov.
 - Don't tell Kath yet. Review on **Mon 14 Dec** (reminder set) and talk to Kath **14–18 Dec**.
 - Go if: Icy + December sales on track (~$2,000+/week), Daniel paid, Capital done, Main ≥ ~$1,500 after restock shipping, Jelani can pay ~$500/month from Feb.
 - Shopify Capital offer (30 Nov): not taken. Collection 1 is funded by the Stock account (~$7k by mid-March); restock YE368 already paid and on its way. Only consider Capital (for stock, never wages) if the Stock account is under ~$4,000 on 1 March.
+
+- Talking points for the Kath conversation (12-month review + days): `docs/kath-12-month-review-talking-points.md`.
