@@ -101,3 +101,18 @@ Room in the budget: ~$160/week now, ~$310–335 with Depop to savings, fun money
 - 2029: back to Europe, or South / Central America
 - Someday soon: Sri Lanka
 Same approach as 2027: personal trips from savings goals, business parts only when a milestone is met.
+
+## Travel + Jelani timeline (updated plan, Jelani's idea)
+Two trips to see Will instead of three. Replaces the earlier March Austria idea and the late Jul–Sep Europe timing.
+
+| When | Jelani | Personal |
+|---|---|---|
+| Early 2027 (Jan–Apr) | Peak summer sales; Collection 1 build-up (Ruby) | Stay home; calls with Will |
+| Early May 2027 | **Collection 1 launch** | |
+| June–July 2027 | Someone packs orders; pre-scheduled content | **Summer with Will** (Austria/Europe) |
+| Sept–Oct 2027 | **Collection 2 launch**, carried into Black Friday (lighter discount, like 2026) | |
+| Dec 2027 – Jan 2028 | Small summer drop | |
+| Jan–Feb 2028 | | **Snow with Will** |
+| Later 2028 | China factory visit + Asia trip | |
+
+Watch-outs: May–June were the two biggest months in 2026, so launch Collection 1 before leaving and arrange order packing while away. If the days change and the pay rise come through, a short early-2027 visit may become affordable; check the numbers first.
