@@ -7,7 +7,7 @@ Saved 1 Dec 2026 at Jelani's request. Use alongside `docs/work-days-decision-202
 - "I'd like to treat them as two things: first, a review of my role and rate after a year, and then how that applies to the new days."
 
 ## 2. What I've delivered this year
-- "I'm running Dental 99's social end to end: the ideas, filming, editing, planning and scheduling. I'm also making the paid ads for Dental Lounge and SII."
+- "I'm running Dental 99's and D99II's social end to end: the ideas, filming, editing, planning and scheduling. I'm also making the paid ads for Dental Lounge and SII."
 - "The Harry's run club content was our best-performing content. Compared with our other posts, it got 48% more views, 228% more shares and almost 5 times the comments."
 - "I delivered Black Friday and Cyber Monday across the brands, including last-minute posts and stories."
 - "I did the link-tap analysis that showed what actually drives bookings, and I've added the community, inclusivity, paid and PR thinking to the D99 strategy."
@@ -21,7 +21,7 @@ Saved 1 Dec 2026 at Jelani's request. Use alongside `docs/work-days-decision-202
 
 ## 4. The change in days
 - "From February I'll go from a 9-day to a 7-day fortnight, about 22% less time."
-- "But the workload is going up: the bigger D99 plan, plus Mark's and Gamer's accounts on top of everything I already do."
+- "But the workload is going up: the bigger D99 plan, plus Mark's and Gamer's accounts on top of everything I already do. That's five streams: Dental 99, D99II, the Dental Lounge and SII ads, Mark and Gamer."
 - "So a straight pro rata pay cut doesn't quite match. I'd be doing more work in less time."
 
 ## 5. The options
@@ -42,3 +42,9 @@ Saved 1 Dec 2026 at Jelani's request. Use alongside `docs/work-days-decision-202
 - After you lay out the options, stop and give Kath room to respond.
 - If she can't agree straight away, ask when you'll have an answer, so it's settled before February.
 - Preferred day off: **Wednesday** (flexible; ask what suits the practice). See the work-days doc.
+
+## Supporting slide: "One creator, a 7-day fortnight" (Nat's addition, D99 brand social strategy deck)
+- 9 → 7 days a fortnight from Feb 2027 · **5 streams**: Dental 99, D99II, DL and SII ads, Mark, Gamer · 1 person creating, editing, planning and scheduling.
+- Realistic rhythm: 3 feed posts a week (not 4–5); stories scheduled two weeks ahead; batch film every fortnight, founders in the same session; one activation a quarter, planned 3 months out.
+- Options to make it fit: rank the five streams; phase in Mark's and Gamer's accounts; add a part-time editor or content assistant; cover DMs on days off and help on event days.
+- Use it to back up option 1 (workload drops to match), and to show options 2–3 are fair if nothing comes off the list.
