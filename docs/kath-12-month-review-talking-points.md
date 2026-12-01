@@ -48,3 +48,20 @@ Saved 1 Dec 2026 at Jelani's request. Use alongside `docs/work-days-decision-202
 - Realistic rhythm: 3 feed posts a week (not 4–5); stories scheduled two weeks ahead; batch film every fortnight, founders in the same session; one activation a quarter, planned 3 months out.
 - Options to make it fit: rank the five streams; phase in Mark's and Gamer's accounts; add a part-time editor or content assistant; cover DMs on days off and help on event days.
 - Use it to back up option 1 (workload drops to match), and to show options 2–3 are fair if nothing comes off the list.
+
+## Your numbers (salary $85,000 for a 9-day fortnight, given 1 Dec; matches ING pay of ~$5,600/month)
+Day rate now: $85,000 ÷ 234 days (9 × 26) = **~$363/day** (full-time equivalent ~$94,400). Take-home uses 2026–27 tax rates incl. Medicare, excl. super (est.).
+
+| At 7 days (182 days/yr) | Day rate | Salary | Take-home / month | / fortnight |
+|---|---|---|---|---|
+| Now, 9 days | $363 | $85,000 | ~$5,610 | ~$2,590 |
+| Option 1: pro rata | $363 | $66,100 | ~$4,540 | ~$2,090 |
+| **Walk-away** (+10%) | $400 | $72,800 | ~$4,910 | ~$2,270 |
+| Option 2 (+15%) | $418 | $76,000 | ~$5,100 | ~$2,350 |
+| **Ask** (+20%) | $436 | $79,300 | ~$5,290 | ~$2,440 |
+| Option 3: same pay | $467 | $85,000 | ~$5,610 | ~$2,590 |
+| (3/3, pro rata, 6 days) | $363 | $56,700 | ~$4,010 | ~$1,850 |
+
+- Personal costs are ~$4,930/month, so **~$400/day is the walk-away**: it covers costs at 7 days without Jelani paying anything.
+- **Ask ~$435/day (~$79k at 7 days).** Grounds: a year in, two planned roles (content + videography) plus paid ads, and strategy and founder accounts now being added.
+- Option 1 leaves ~$400/month short of costs, so it only works with the workload cut *and* Jelani paying ~$500/month.
