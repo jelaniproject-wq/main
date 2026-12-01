@@ -65,3 +65,10 @@ Day rate now: $85,000 ÷ 234 days (9 × 26) = **~$363/day** (full-time equivalen
 - Personal costs are ~$4,930/month, so **~$400/day is the walk-away**: it covers costs at 7 days without Jelani paying anything.
 - **Ask ~$435/day (~$79k at 7 days).** Grounds: a year in, two planned roles (content + videography) plus paid ads, and strategy and founder accounts now being added.
 - Option 1 leaves ~$400/month short of costs, so it only works with the workload cut *and* Jelani paying ~$500/month.
+
+## If Kath says "we'll hire someone to help"
+- "That's great, and I think it'll make a big difference. Hiring usually takes a while though, so can we agree what happens until they start?"
+- "Until the extra hands come on, I see two fair options: my pay stays at what it is now, or I don't take on the extra work yet (for example, Mark's and Gamer's accounts start once the new person is in)."
+- "Could we set a date to check in, say end of March? If the role isn't filled by then, we look at it again."
+- "If I'm training or managing the new person, that's extra responsibility, so let's include that when we talk about my rate."
+- Get it in writing: which streams are paused or covered until the hire starts, the interim pay, and the check-in date.
