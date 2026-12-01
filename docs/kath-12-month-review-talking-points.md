@@ -49,7 +49,7 @@ Saved 1 Dec 2026 at Jelani's request. Use alongside `docs/work-days-decision-202
 - Options to make it fit: rank the five streams; phase in Mark's and Gamer's accounts; add a part-time editor or content assistant; cover DMs on days off and help on event days.
 - Use it to back up option 1 (workload drops to match), and to show options 2–3 are fair if nothing comes off the list.
 
-## Your numbers (salary $85,000 for a 9-day fortnight, given 1 Dec; matches ING pay of ~$5,600/month)
+## Your numbers (salary $85,000 + super on top, for a 9-day fortnight; given 1 Dec; matches ING pay of ~$5,600/month)
 Day rate now: $85,000 ÷ 234 days (9 × 26) = **~$363/day** (full-time equivalent ~$94,400). Take-home uses 2026–27 tax rates incl. Medicare, excl. super (est.).
 
 | At 7 days (182 days/yr) | Day rate | Salary | Take-home / month | / fortnight |
