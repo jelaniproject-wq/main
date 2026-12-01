@@ -14,7 +14,7 @@ Saved 1 Dec 2026 at Jelani's request. Use alongside `docs/work-days-decision-202
 - "I'm handling a lot of the DMs and comments too, which is really a booking channel."
 
 ## 3. How the role has grown
-- "When I was hired, my contract was for organic content, with a videographer assisting me. He left before I started, so from day one I took on the videography myself, and the paid content as well, across all four brands."
+- "When I was hired, my contract was for organic content across all four brands, with a videographer assisting me. He left before I started, so from day one I took on the videography myself. The paid ads for all four brands were added on top."
 - "Strategy has always been in my job description, but taking on the videography and paid ads meant I haven't had the breathing room to properly work on it."
 - "Now strategy is becoming a bigger focus, plus personal brand strategy and content for Mark and Gamer, on top of everything I already do."
 - "So I'm effectively doing what was planned as two roles, plus paid, and now more strategy. I'm keen to keep doing it. I just want my role and pay to reflect it."
