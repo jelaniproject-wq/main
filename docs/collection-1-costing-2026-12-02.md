@@ -82,3 +82,9 @@ Unsold stock in the base case (~40 sets + 10 boardies) isn't lost: it stays on t
 - **Keep the classics at the current factory for now**: known fit, ~A$25/set, $152 price. Moving them to Elaine means new patterns and fit risk (Darcy already runs small) and higher cost.
 - **Test the new factory on Scout first**: the Collection 1 Scout versions are already being made by Elaine. Compare fit, quality and cost after May, then decide whether to move the classics for the second half (and price them ~$160+).
 - **Size it to cash**: ~150 sets (Scout/Darcy/FITJ XS–M, Romi S/M) ≈ $3.7k, paid early March alongside Collection 1 drop 1 (~$9k). Check the Stock account first; pre-orders can fund it.
+
+**Update 2 Dec (Jelani):** concern is a quality mismatch between classics (old factory) and the new collection (Elaine). Revised plan:
+- Send Elaine the old pieces (Scout, Darcy, FITJ, Romi) as fit references, with a measurement sheet per size, and ask for a sample of each plus a bulk price.
+- Ruby checks the samples against the originals (fit, sizing, finishing). Chance to fix Darcy running small on purpose.
+- If they match and the price works, the April/May restock comes from Elaine, and classics move to ~$160. Otherwise the restock stays with the old factory and the switch moves to the second half.
+- Old factory stays the backup. Ask Elaine about her CNY closure: samples need to be back by ~mid-Feb to order in time for April.
