@@ -97,3 +97,6 @@ Pre-orders: open ~14–15 Dec (after Icy launch week), back-in-stock lists email
 Chinese New Year 2027 is 6 Feb; ask the factory their closing/reopening dates and the last order date for the bridge set.
 
 **Decided 2 Dec:** restock pre-order launches **Tue 15 Dec, 7pm**. Prep reminder set for Fri 11 Dec (caps, wording, email, Boxing Day follow-up, Icy launch check).
+
+## Money Map (2 Dec)
+Dashboard: https://claude.ai/artifact/DtQdJLwXXCab6V1ew9NGrL (live Shopify sales + plan files). 2027 plan raised to **$162k** (Jan–Jun $72k, Jul–Dec $90k, Jelani's view); goal line stays $150k. FY 2026–27 so far (to 2 Dec): $64.6k net sales, 675 orders, ~$19.4k est. profit.
