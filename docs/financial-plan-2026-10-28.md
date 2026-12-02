@@ -122,3 +122,7 @@ Target **~$7,000 in the Stock account by mid-March 2027**, so Collection 1 (May 
 | Jan–Mar: split the ~$2,000/month freed after Daniel: $1,000 Amex, $1,000 Stock | ~$3,000 |
 | **Total** | **~$7,000** |
 Checkpoints: end Dec ~$1,500 · end Jan ~$3,000 · end Feb ~$5,000 · mid-Mar ~$7,000. If short, Collection 1 starts with 2 styles or uses pre-orders. Once Capital is repaid (~Mar–Apr), 17% more of sales goes to Stock, so Collection 2 is easier.
+
+## Reminders set (2 Dec 2026)
+- **Every Monday 8:37am:** 10% of last week's payouts → Tax account; 10% → Stock account once Daniel is paid (skip if Main < ~$1,500).
+- **27th of every month, 8:39am:** Amex payment (minimum in Dec; ~$1,000 from Jan; pay only after a payout lands).
