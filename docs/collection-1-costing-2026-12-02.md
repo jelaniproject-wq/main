@@ -63,3 +63,11 @@ The Stock account target is **~$7,000 by mid-March**; this order is **~$13–16.
 Higher prices still come out ahead even if ~10% fewer pieces sell, because each sale keeps more. They lose out only if sales drop by more than ~15%.
 
 Notes: keep core Scout restocks (plain colours) nearer today's price (~$160–170 a set) so the existing customers aren't hit by a ~25% jump on the same shape; the trim versions and new shapes carry the premium. Launch at full price, with the new pricing explained (better workmanship, fabric, design), and watch the first 2 weeks' conversion against Scout.
+
+## 6. Re-check and a strong-launch case (2 Dec)
+Re-checked: the base figures add up (mid ~$30,800, higher ~$38,100). The base case is deliberately cautious: 10% unsold, 20% discounted, Meta at 17% of sales.
+| 100 of each | Base case | Strong launch (90% full price, 10% discounted, all sold, Meta 12%) |
+|---|---|---|
+| Mid pricing | ~$30,800 left | ~$41,800 left |
+| Higher pricing | ~$38,100 left | **~$50,800 left** |
+Unsold stock in the base case (~40 sets + 10 boardies) isn't lost: it stays on the shelf to sell later.
