@@ -76,3 +76,9 @@ Unsold stock in the base case (~40 sets + 10 boardies) isn't lost: it stays on t
 - **May could be huge (milestone month: $25k = best month ever, $30k+ = milestone).** If it is, Smalls in drop 1 could sell out within weeks, like the restocks (core XS/S sell out ~5–6 weeks after landing).
 - Before paying: **ask Elaine about a fast reorder for May** (lead time, minimum, price for a top-up of Smalls), **or order extra Smalls upfront**. Use the Scout size split as a guide (S ~47%, M ~25%, XS ~21%, L ~7%), but these new shapes may run small: check fit notes from Ruby's samples.
 - Minimums per colour vs per style (under 50 sets was $18 vs $12.80).
+
+## Proven-style restock for April/May (discussed 2 Dec)
+- **Yes to a restock landing ~April**: the late-Jan restock's Smalls/XS will likely sell out by ~mid-March (5–6 weeks), and April 2026 was a stockout month ($2.0k). Order when the old factory reopens after CNY (late Feb / early Mar).
+- **Keep the classics at the current factory for now**: known fit, ~A$25/set, $152 price. Moving them to Elaine means new patterns and fit risk (Darcy already runs small) and higher cost.
+- **Test the new factory on Scout first**: the Collection 1 Scout versions are already being made by Elaine. Compare fit, quality and cost after May, then decide whether to move the classics for the second half (and price them ~$160+).
+- **Size it to cash**: ~150 sets (Scout/Darcy/FITJ XS–M, Romi S/M) ≈ $3.7k, paid early March alongside Collection 1 drop 1 (~$9k). Check the Stock account first; pre-orders can fund it.
