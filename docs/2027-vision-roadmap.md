@@ -134,3 +134,7 @@ China/Asia moves to after South America (or a stop on the way). Wedding month No
 3. Orders packed without Jelani: a 3PL (fulfilment warehouse) or a paid packer, with returns and exchanges handled.
 4. Content, ads and launches run remotely: Ruby on design/production, a content/ads helper, collections planned 6 months ahead.
 5. Dental: leave (or take unpaid leave) before May 2028.
+
+## New-print samples on existing shapes (Icy/Romi style), arrived 2 Dec
+Jelani: cute, could be better. Question: release as a bridge between Iris (Jan–Feb) and Collection 1 (last week of April)?
+Recommendation: **don't produce for March–April.** 2026: Feb $6.3k, Mar $4.9k, Apr $2.0k (partly stockouts) vs May $10.4k; autumn is the slow swim season, and production would be ordered around CNY (6 Feb) and paid just as Collection 1 needs the Stock account. Instead: refine the samples slowly (cheap), and hold them for the **Sept–Oct 2027** pre-Black Friday window or the **Dec 2027 – Jan 2028 summer drop**. Use Mar–Apr for content (Ruby, behind the scenes, Collection 1 teasers) and selling the restock and Iris. Only exception: a small run (30–50 sets) of the single best print, if the Stock account hits its end-Jan checkpoint (~$3,000) and it lands by mid-March.
