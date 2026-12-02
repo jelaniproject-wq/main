@@ -71,3 +71,8 @@ Re-checked: the base figures add up (mid ~$30,800, higher ~$38,100). The base ca
 | Mid pricing | ~$30,800 left | ~$41,800 left |
 | Higher pricing | ~$38,100 left | **~$50,800 left** |
 Unsold stock in the base case (~40 sets + 10 boardies) isn't lost: it stays on the shelf to sell later.
+
+## Ordering checklist (keep for when Collection 1 stock is ordered)
+- **May could be huge (milestone month: $25k = best month ever, $30k+ = milestone).** If it is, Smalls in drop 1 could sell out within weeks, like the restocks (core XS/S sell out ~5–6 weeks after landing).
+- Before paying: **ask Elaine about a fast reorder for May** (lead time, minimum, price for a top-up of Smalls), **or order extra Smalls upfront**. Use the Scout size split as a guide (S ~47%, M ~25%, XS ~21%, L ~7%), but these new shapes may run small: check fit notes from Ruby's samples.
+- Minimums per colour vs per style (under 50 sets was $18 vs $12.80).

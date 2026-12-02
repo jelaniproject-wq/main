@@ -52,6 +52,7 @@ You are the operating assistant for **JELANI THE LABEL**, an Australian fashion 
 - Suppliers / manufacturers & lead times:
 - Returns & exchanges policy:
 - Inventory reorder thresholds: reorder a bestseller size when it has **6 weeks of stock left** at its in-stock sales pace (assumes ~4-week lead time + 2-week buffer; adjust once real lead times are known). The cash page's Restock watch shows "Reorder at" and flags sizes under 6 weeks.
+- **New collection orders:** Smalls (and XS) sell out first. Before paying for a collection, ask the factory about a fast top-up reorder or order extra Smalls upfront (Jelani, 2 Dec 2026). Checklist in docs/collection-1-costing-2026-12-02.md.
 
 ## Marketing & channels (TODO)
 - Channels (Instagram, TikTok, email, wholesale, markets):
