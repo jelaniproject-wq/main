@@ -46,3 +46,20 @@ The Stock account target is **~$7,000 by mid-March**; this order is **~$13–16.
 - 50 of each for the new shapes (Halter, Bandeau, Boardies) to test, 100 of Scout + Micro.
 - Pre-orders for one new style (cash in before production).
 - Not Shopify Capital for this unless the Stock account is under ~$4k on 1 March (agreed rule).
+
+## 5. Higher pricing scenario (Jelani, 2 Dec: "potentially even a bit higher")
+| Item | Top | Bottom | Set | Landed cost as % of ex-GST price |
+|---|---|---|---|---|
+| Scout (trim versions) | $100 | $90 | $190 | ~16% |
+| Micro | $100 | $90 | $190 | ~16% |
+| Halter + mini swim short | $120 | $110 | $230 | ~17% |
+| Bandeau | $110 | $90 | $200 | ~16% |
+| Boardies | | | $130 | ~22% |
+
+| 100 of each, one season | Mid pricing (section 2) | Higher pricing, same sell-through | Higher pricing, ~10% fewer sold |
+|---|---|---|---|
+| Net sales (ex GST) | ~$63,000 | ~$72,600 | ~$64,100 |
+| Left before overheads | ~$30,000 | **~$38,400** | ~$31,600 |
+Higher prices still come out ahead even if ~10% fewer pieces sell, because each sale keeps more. They lose out only if sales drop by more than ~15%.
+
+Notes: keep core Scout restocks (plain colours) nearer today's price (~$160–170 a set) so the existing customers aren't hit by a ~25% jump on the same shape; the trim versions and new shapes carry the premium. Launch at full price, with the new pricing explained (better workmanship, fabric, design), and watch the first 2 weeks' conversion against Scout.
