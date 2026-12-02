@@ -21,3 +21,15 @@ Not ordered yet: waiting on Elaine's quote. With samples, production (4–6 week
 | January | ~$3,000 | ~$14,000 | ~$3,000 | **~$19–21k** |
 | February | ~$1,500 | ~$8,000 | ~$2,500 | **~$11–13k** |
 Comparison: Jan 2026 $10.7k, Nov 2026 $23.5k. Icy and the restock are already paid for, so after Meta and fees most of this is cash for Daniel, the Amex and the Stock account.
+
+## Update 2 Dec (Jelani)
+- **Iris:** likely lands Jan or Feb, same price as Icy ($152 a set). Quantity TBC (assume 100 sets like Icy): ~$8,300 ex GST in its launch month, ~$13,000 if all sell.
+- **Restock:** the factory says production will be *done* before CNY (6 Feb). Shipping comes after that, so arrival could be anywhere from mid-Jan to mid/late Feb.
+
+| Net sales (ex GST) | Restock lands mid-Jan | Restock lands mid/late Feb |
+|---|---|---|
+| December | ~$11–13k | ~$11–13k |
+| January | ~$19–21k (+ Iris if it lands) | ~$6k + Iris (~$8k if it lands in Jan) |
+| February | ~$11–13k (+ Iris if Feb) | ~$16k + Iris tail |
+| March | ~$6–8k | ~$9–11k |
+Ask the factory: the exact ship date, and whether finished styles (e.g. Scout and Darcy Smalls) can ship early by air before the rest.
