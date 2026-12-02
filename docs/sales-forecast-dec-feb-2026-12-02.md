@@ -33,3 +33,31 @@ Comparison: Jan 2026 $10.7k, Nov 2026 $23.5k. Icy and the restock are already pa
 | February | ~$11–13k (+ Iris if Feb) | ~$16k + Iris tail |
 | March | ~$6–8k | ~$9–11k |
 Ask the factory: the exact ship date, and whether finished styles (e.g. Scout and Darcy Smalls) can ship early by air before the rest.
+
+## Restock YE368: finance answers (2 Dec, estimates at US$0.65)
+**1. AUD charged for production (US$2,917.75):** ~A$4,490 at 0.65; ~A$4,620 if the card or bank added a ~3% international fee. Check the real amount on the ANZ statement.
+**2. Shipping (US$446), due before it ships:** budget **~A$710** (incl. a possible fee). Whole order landed ≈ A$5,175 ≈ **A$25 a set**.
+**3. Revenue and profit** (415 pieces: 210 tops × $80 + 205 bottoms × $72 = $31,560 retail incl. GST)
+| Scenario | Revenue incl. GST | Ex GST | Left after stock + fees | Left after Meta too (17%) |
+|---|---|---|---|---|
+| All sold at full price | $31,560 | $28,700 | ~$22,600 | **~$17,700** |
+| Realistic: 80% sold by end Feb, ~5% welcome codes | $24,000 | $21,800 | ~$15,900 | **~$12,200** |
+| All sold at 25% off | $23,700 | $21,500 | ~$15,600 | ~$12,000 |
+| All sold at 30% off (BF-style) | $22,100 | $20,100 | ~$14,200 | ~$10,800 |
+Before other running costs, tax and Jelani's pay.
+
+**4. Cash flow until it lands** (est.; replace with today's Main balance)
+| | December | January (restock lands mid/late Feb) |
+|---|---|---|
+| Start (Main est.: $4,283 on 26 Nov + BF payouts − A$4,620 production) | ~$8,000 | ~$9,500 |
+| + Payouts (Icy launch + other stock; Jan Icy tail, no restock) | +$13,000 | +$7,000 |
+| − Restock shipping | −$710 | |
+| − Daniel (last payment) | −$2,000 | |
+| − Shoot (photography $1,000 + models/location) | −$1,150 | |
+| − Meta ($70/day) | −$2,170 | −$2,170 |
+| − Amex (minimum in Dec; $1,000/month from Jan) | −$300 | −$1,000 |
+| − Bills (est.) | −$1,000 | −$1,000 |
+| − Tax account 10% + Stock account 10% of payouts | −$2,600 | −$1,400 |
+| − Iris production (100 sets × ~A$25, if paid in Dec/Jan) | | −$2,500 |
+| **End** | **~$9,500** | **~$8,400** |
+Fine even if the restock lands late, as long as December sales hold up. Watch: BAS for Oct–Dec (due ~28 Feb) will be bigger after Black Friday (est. $3.5–4.5k); Tax account is $1,613 + the 10% transfers.
