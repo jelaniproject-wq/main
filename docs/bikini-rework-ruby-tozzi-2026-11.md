@@ -120,3 +120,6 @@ Source: docs/financial-plan-2026-10-28.md and docs/2027-vision-roadmap.md on bra
 - Super: an individual paid by the hour mainly for her own labour can count as an employee for super purposes, even with an ABN. Check with the ATO employee/contractor decision tool or the accountant. Current rate 12%.
 - Keep every tax invoice and her hours log. Design fees are a normal business expense.
 - TPAR reporting doesn't apply (fashion design isn't a listed industry). A future sales-share/royalty would need its own advice.
+
+## Finance update (3 Dec 2026, Nat)
+- Shopify Capital now expected to be **paid off in December 2026** (earlier than the Mar-Apr estimate). The ~17% sales holdback (~$1,600/month) is freed from January, which helps with the mid-Jan bulk deposit and could bring the Ruby Block 2 decision forward. Fresh Capital is available as a backup for the deposit.
