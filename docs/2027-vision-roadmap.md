@@ -116,3 +116,21 @@ Two trips to see Will instead of three. Replaces the earlier March Austria idea 
 | Later 2028 | China factory visit + Asia trip | |
 
 Watch-outs: May–June were the two biggest months in 2026, so launch Collection 1 before leaving and arrange order packing while away. If the days change and the pay rise come through, a short early-2027 visit may become affordable; check the numbers first.
+
+### Update (Will's plan, 2 Dec): replaces the table above from July 2027
+| When | Jelani | Personal |
+|---|---|---|
+| Early May 2027 | Collection 1 launch | |
+| **July–Aug 2027** | Someone packs orders; content scheduled ahead | **Europe together** |
+| Sept–Oct 2027 | Collection 2 launch, carried into Black Friday | Home |
+| **Nov 2027 – Apr 2028** | Black Friday, summer drop, peak season | **Will home for the whole summer** (snow trip Jan–Feb 2028 no longer needed) |
+| **May–Aug 2028** | Runs remotely (fulfilment + content covered) | **Ski season in Chile** (logistics unchecked) |
+| **Late 2028 onwards** | Work on Jelani together on the road; grow internationally | **Backpack South America** for as long as possible |
+China/Asia moves to after South America (or a stop on the way). Wedding month Nov 2027 overlaps with Will coming home, which is fine.
+
+**What has to be true by ~April 2028 to leave for Chile:**
+1. Jelani pays Jelani a wage. Backpacking South America costs less than Sydney (est. ~$2,500–3,500/month incl. travel vs ~$4,930 at home), so a wage of ~$3,000/month is the target. At 2026 margins that needs average net sales of roughly **$16–18k/month** (2026: ~$9.6k), or better margins from the new pricing.
+2. Amex and all debts cleared; ~3 months' expenses saved as a buffer.
+3. Orders packed without Jelani: a 3PL (fulfilment warehouse) or a paid packer, with returns and exchanges handled.
+4. Content, ads and launches run remotely: Ruby on design/production, a content/ads helper, collections planned 6 months ahead.
+5. Dental: leave (or take unpaid leave) before May 2028.
