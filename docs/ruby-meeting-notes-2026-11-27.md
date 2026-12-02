@@ -158,3 +158,18 @@ Asymmetric / split leg. One leg (or a full-length panel down one leg): charcoal 
 - **2 Dec, Elaine (TY Fashion):** black fabric arrives early next week. Fabric for protos: YCTN-095-RE, 78% recycled polyamide / 22% elastane, 200gsm (similar to Carvico Vita). Bulk cost if same fabric + workmanship as the pink (CMNTY GRDN) sample: ~USD 9.0-9.3/pc FOB (the pink sample sold at USD 9.5/pc). Merchandiser Becky now cc'd on production.
 - **Ruby's answers (2 Dec):** fitting follows the sized spec (pink sample = reference only); workmanship per construction page (main + lining bagged-out seams, internal zig-zag stitch on lining, half flat elastic along all edges), she can send a video; FOB price is good.
 - **2 Dec:** TY Fashion closed **1-20 Feb 2027** (Chinese New Year). Elaine confirmed proto request is tops only (JL27-T01, JL27-T02). Trims sourcing is now urgent so Scout PP, bandeau and mini short can sample before the closure.
+
+## Collection timeline (from Ruby, 3 Dec)
+| Milestone | Date |
+|---|---|
+| Strike-off + lab dip requests to factory | by ~11 Dec (next week latest) |
+| 1st protos due | Fri 18 Dec |
+| 1st proto fit | 23/24 Dec (evening); comments back to factory ASAP |
+| PP samples due (correct colours/prints) | 8 Jan |
+| 1st PP fit (only one PP round) | week of 11-15 Jan |
+| **Bulk orders placed** (fabric ordering + dye/print before CNY); photo-shoot samples can be requested now too | ~15 Jan |
+| Factory closed (CNY) | 1-20 Feb |
+| Bulk production starts | 20 Feb |
+| Bulk ex-factory | 20 Mar |
+| Launch | Thu 6 May (after the event) or Wed 29 Apr |
+Critical path: Icy's 4 Micro prints + Ruby's Pantones + trims sourcing must land by ~11 Dec. Bulk deposit likely due mid-Jan (check vs Finance plan: stock fund target was $7k by mid-March).
