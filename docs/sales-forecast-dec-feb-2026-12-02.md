@@ -71,3 +71,9 @@ Order of payments:
 4. Restock shipping (~A$710): only when the factory says it's ready to ship.
 5. Transfers every Monday (reminder set, 8:37am): 10% of last week's payouts → Tax account (from Mon 7 Dec); 10% → Stock account once Daniel is paid, or earlier if Main stays above ~$1,500.
 Revised Main end of Dec: ~$4,000–5,000 (est.), end of Jan ~$3,000–5,000 if the restock lands late and Iris is paid in Jan.
+
+## Pricing decision draft (2 Dec)
+- **Icy** (old factory, same as core styles): launch at **$152** ($80 / $72).
+- **Iris** (new factory, Elaine; costs more): price higher than core, likely **$165–170 a set**, set once Elaine's quote is in (aim for landed cost ≤ ~20% of the ex-GST price). Doubles as a test of the premium pricing planned for the May collection.
+- **Core styles** (Scout, Darcy, FITJ): stay $152 for now; review in May alongside the new collection (likely ~$160).
+- Note: the Iris figures above assumed $152 and ~A$25/set; update when the quote arrives.
