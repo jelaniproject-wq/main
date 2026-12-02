@@ -49,7 +49,7 @@ Before other running costs, tax and Jelani's pay.
 **4. Cash flow until it lands** (est.; replace with today's Main balance)
 | | December | January (restock lands mid/late Feb) |
 |---|---|---|
-| Start (Main est.: $4,283 on 26 Nov + BF payouts − A$4,620 production) | ~$8,000 | ~$9,500 |
+| Start (Main est.: $4,283 on 26 Nov + BF payouts − A$4,620 production) | ~$8,000 | ~$11,000 |
 | + Payouts (Icy launch + other stock; Jan Icy tail, no restock) | +$13,000 | +$7,000 |
 | − Restock shipping | −$710 | |
 | − Daniel (last payment) | −$2,000 | |
@@ -59,5 +59,5 @@ Before other running costs, tax and Jelani's pay.
 | − Bills (est.) | −$1,000 | −$1,000 |
 | − Tax account 10% + Stock account 10% of payouts | −$2,600 | −$1,400 |
 | − Iris production (100 sets × ~A$25, if paid in Dec/Jan) | | −$2,500 |
-| **End** | **~$9,500** | **~$8,400** |
+| **End** | **~$11,000** | **~$10,000** |
 Fine even if the restock lands late, as long as December sales hold up. Watch: BAS for Oct–Dec (due ~28 Feb) will be bigger after Black Friday (est. $3.5–4.5k); Tax account is $1,613 + the 10% transfers.
