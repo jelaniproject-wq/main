@@ -95,3 +95,5 @@ Works if: the bridge is paid after the Icy launch payouts land (~mid-Dec) and af
 Factory: trying to ship by 10 Jan; Jelani expects ~15 Jan. Air freight ~1–2 weeks incl. customs → **arrives ~25–30 Jan (est.)**.
 Pre-orders: open ~14–15 Dec (after Icy launch week), back-in-stock lists emailed first; promise **"ships from 6 Feb"** (a week's buffer). Caps at ~70% of incoming per size. Pre-order money lands in Dec–Jan, which covers the bridge order and Iris.
 Chinese New Year 2027 is 6 Feb; ask the factory their closing/reopening dates and the last order date for the bridge set.
+
+**Decided 2 Dec:** restock pre-order launches **Tue 15 Dec, 7pm**. Prep reminder set for Fri 11 Dec (caps, wording, email, Boxing Day follow-up, Icy launch check).
