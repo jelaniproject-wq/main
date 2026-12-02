@@ -90,3 +90,8 @@ Order 100 sets this month (~A$2,450), lands Feb, launch in the Mar–Apr gap. Fu
 | − Iris (cost TBC, new factory, est.) | | −$3,000 |
 | **End** | **~$3,300** | **~$2,400** |
 Works if: the bridge is paid after the Icy launch payouts land (~mid-Dec) and after Daniel; Main never drops below ~$1,500; the factory confirms a December order still lands before/around CNY; the order goes with a written fix list from the samples. Stock account transfers start properly from February, when the restock, Iris and the bridge are all selling.
+
+## Restock timing update (2 Dec)
+Factory: trying to ship by 10 Jan; Jelani expects ~15 Jan. Air freight ~1–2 weeks incl. customs → **arrives ~25–30 Jan (est.)**.
+Pre-orders: open ~14–15 Dec (after Icy launch week), back-in-stock lists emailed first; promise **"ships from 6 Feb"** (a week's buffer). Caps at ~70% of incoming per size. Pre-order money lands in Dec–Jan, which covers the bridge order and Iris.
+Chinese New Year 2027 is 6 Feb; ask the factory their closing/reopening dates and the last order date for the bridge set.
