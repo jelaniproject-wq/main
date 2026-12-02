@@ -68,3 +68,10 @@ See the chat on 29 Nov.
 - Shopify Capital offer (30 Nov): not taken. Collection 1 is funded by the Stock account (~$7k by mid-March); restock YE368 already paid and on its way. Only consider Capital (for stock, never wages) if the Stock account is under ~$4,000 on 1 March.
 
 - Talking points for the Kath conversation (12-month review + days): `docs/kath-12-month-review-talking-points.md`.
+
+## Government support: NEIS → Self-Employment Assistance (checked 2 Dec)
+- NEIS was replaced on 1 July 2022 by **Self-Employment Assistance (SEA)**, run through Workforce Australia providers.
+- **The allowance** (Self-Employment Allowance, up to 39 weeks, fortnightly) is only for people on **JobSeeker**. On a $85k salary (or 7–9 days a fortnight) Jelani wouldn't qualify; it only becomes relevant if she leaves dental and qualifies for JobSeeker, and income/asset tests would still apply.
+- **Parts that may not need JobSeeker:** Business Health Checks, business advice sessions, and Small Business Coaching (18+, includes $300 for business expenses) for new or micro businesses (up to 4 employees) the provider assesses as viable. Worth asking a local SEA provider.
+- Also free: Business Connect NSW advisers; Small Business Debt Helpline (1800 413 828) for the Amex.
+Sources: dewr.gov.au/self-employment-assistance; workforceaustralia.gov.au (small businesses → self-employment assistance); DSS Social Security Guide 3.11.3.70.
