@@ -77,3 +77,16 @@ Revised Main end of Dec: ~$4,000–5,000 (est.), end of Jan ~$3,000–5,000 if t
 - **Iris** (new factory, Elaine; costs more): price higher than core, likely **$165–170 a set**, set once Elaine's quote is in (aim for landed cost ≤ ~20% of the ex-GST price). Doubles as a test of the premium pricing planned for the May collection.
 - **Core styles** (Scout, Darcy, FITJ): stay $152 for now; review in May alongside the new collection (likely ~$160).
 - Note: the Iris figures above assumed $152 and ~A$25/set; update when the quote arrives.
+
+## Bridge drop (new print on Icy/Romi shapes), Jelani's plan 2 Dec
+Order 100 sets this month (~A$2,450), lands Feb, launch in the Mar–Apr gap. Funding chain: Icy + restock + Iris fund Ruby's collection; the bridge sales fund the gap and the event.
+| Main (est.) | December | January |
+|---|---|---|
+| Start | $1,381 | ~$3,300 |
+| + Payouts | +$13,000 | +$7,000 (restock late) |
+| − Shoot, Daniel, Meta, Amex, bills, Tax 10% | −$7,900 | −$4,900 |
+| − Restock shipping | −$710 | |
+| − Bridge order | −$2,450 | |
+| − Iris (cost TBC, new factory, est.) | | −$3,000 |
+| **End** | **~$3,300** | **~$2,400** |
+Works if: the bridge is paid after the Icy launch payouts land (~mid-Dec) and after Daniel; Main never drops below ~$1,500; the factory confirms a December order still lands before/around CNY; the order goes with a written fix list from the samples. Stock account transfers start properly from February, when the restock, Iris and the bridge are all selling.
