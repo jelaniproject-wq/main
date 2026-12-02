@@ -61,3 +61,13 @@ Before other running costs, tax and Jelani's pay.
 | − Iris production (100 sets × ~A$25, if paid in Dec/Jan) | | −$2,500 |
 | **End** | **~$11,000** | **~$10,000** |
 Fine even if the restock lands late, as long as December sales hold up. Watch: BAS for Oct–Dec (due ~28 Feb) will be bigger after Black Friday (est. $3.5–4.5k); Tax account is $1,613 + the 10% transfers.
+
+## Correction 2 Dec: Main is $1,381 (Jelani), not ~$8,000
+The 10% Tax and Stock transfers haven't started yet. December is tighter than the table above.
+Order of payments:
+1. Keep Main for Meta and bills this week. No catch-up transfers now.
+2. Shoot ($1,000): pay from this/next week's payouts; ask for 14-day terms.
+3. Daniel ($2,000): from Icy launch payouts (~14–18 Dec), before his holiday.
+4. Restock shipping (~A$710): only when the factory says it's ready to ship.
+5. Transfers every Monday (reminder set, 8:37am): 10% of last week's payouts → Tax account (from Mon 7 Dec); 10% → Stock account once Daniel is paid, or earlier if Main stays above ~$1,500.
+Revised Main end of Dec: ~$4,000–5,000 (est.), end of Jan ~$3,000–5,000 if the restock lands late and Iris is paid in Jan.
