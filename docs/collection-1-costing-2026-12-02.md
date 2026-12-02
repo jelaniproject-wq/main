@@ -1,0 +1,48 @@
+# Collection 1 (May 2027): rough costing and pricing (hypothetical, 2 Dec 2026)
+
+**All estimates.** Replace with Elaine's sample and bulk prices when they arrive.
+Base: the last order (YE368, Nov 2026) cost US$12.66/set + logos + US$2.15/set shipping ≈ **A$24.50/set landed** (US$0.65). New styles add trims, prints, more fabric and better workmanship, so they cost more. No import duty on swimwear from China (ChAFTA); the import GST is claimed back.
+
+## 1. Cost to order 100 of each (landed, AUD)
+| Item | Per unit (low–high) | 100 units |
+|---|---|---|
+| Scout (new colours + tassel / water drop / lace / beads) | $25–29 /set | $2,500–2,900 |
+| Micro (4 Icy prints) | $26–32 /set | $2,600–3,200 |
+| Halter + mini swim short (rubber patch) | $31–41 /set | $3,100–4,100 |
+| Bandeau (elastic + toggles) | $26–32 /set | $2,600–3,200 |
+| Boardies (unisex) | $22–31 each | $2,200–3,100 |
+| **Total stock (400 sets + 100 boardies)** | | **~$13,000–16,500** |
+| Samples this round (~10 versions + protos) | | ~$1,500–3,000 |
+| Shoot, Ruby's fees | | TBC |
+
+**Watch: colour minimums.** The factory charged $18/set under 50 sets per style vs $12.80 at 50+. 100 Scouts split across 4 colourways is 25 each: ask Elaine whether the minimum is per style or per colour.
+
+## 2. Suggested new prices (incl. GST)
+Current: top $80 + bottoms $72 = $152 a set.
+| Item | Top | Bottom | Set | Landed cost as % of ex-GST price |
+|---|---|---|---|---|
+| Scout | $90 | $80 | $170 | ~17% |
+| Micro | $90 | $80 | $170 | ~18% |
+| Halter + mini swim short | $100 | $95 | $195 | ~20% |
+| Bandeau | $95 | $80 | $175 | ~18% |
+| Boardies | | | $110 | ~27% |
+Healthy target: landed cost ≤ 20–25% of the ex-GST price, which leaves room for ads, wholesale (half of retail) and sales.
+
+## 3. What 100 of each could make (one season)
+Assumes 70% sell at full price, 20% at ~25% off (end of season / Black Friday), 10% unsold, collabs or samples.
+| | Estimate |
+|---|---|
+| Net sales (ex GST) | ~$63,000 |
+| − Stock | −$14,700 |
+| − Payment fees (3%) | −$1,900 |
+| − Meta (~17% of sales, as in 2026) | −$11,000 |
+| − Samples, shoot, Ruby (guess) | −$5,000 |
+| **Left before overheads** | **~$30,000** |
+For comparison: the same 400 sets at today's $152 and current cost would leave ~$26,000. Better pricing adds ~$4–5k per 100 of each, if it sells through at the same rate.
+
+## 4. The catch: cash in March
+The Stock account target is **~$7,000 by mid-March**; this order is **~$13–16.5k + samples**. Options:
+- **Drop 1 (May):** Scout + Micro + Halter, 100 each (~$8–10k). **Drop 2 (Sep–Oct, before BF):** Bandeau + Boardies, funded by drop 1 sales.
+- 50 of each for the new shapes (Halter, Bandeau, Boardies) to test, 100 of Scout + Micro.
+- Pre-orders for one new style (cash in before production).
+- Not Shopify Capital for this unless the Stock account is under ~$4k on 1 March (agreed rule).
