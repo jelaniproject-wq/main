@@ -173,3 +173,4 @@ Asymmetric / split leg. One leg (or a full-length panel down one leg): charcoal 
 | Bulk ex-factory | 20 Mar |
 | Launch | Thu 6 May (after the event) or Wed 29 Apr |
 Critical path: Icy's 4 Micro prints + Ruby's Pantones + trims sourcing must land by ~11 Dec. Bulk deposit likely due mid-Jan (check vs Finance plan: stock fund target was $7k by mid-March).
+- **3 Dec (Nat):** happy with the timeline; will make the mid-Jan bulk deposit work, leaning on Shopify Capital if needed.
