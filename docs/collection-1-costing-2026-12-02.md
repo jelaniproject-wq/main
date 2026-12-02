@@ -38,7 +38,7 @@ Assumes 70% sell at full price, 20% at ~25% off (end of season / Black Friday), 
 | − Meta (~17% of sales, as in 2026) | −$11,000 |
 | − Samples, shoot, Ruby (guess) | −$5,000 |
 | **Left before overheads** | **~$30,000** |
-For comparison: the same 400 sets at today's $152 and current cost would leave ~$26,000. Better pricing adds ~$4–5k per 100 of each, if it sells through at the same rate.
+For comparison (bikini sets only, no boardies): 400 sets at today's $152 and today's cost would leave ~$22,800; at the new prices and higher costs ~$26,900. So the price rise more than pays for the better workmanship (~+$4k), if it sells through at the same rate.
 
 ## 4. The catch: cash in March
 The Stock account target is **~$7,000 by mid-March**; this order is **~$13–16.5k + samples**. Options:
