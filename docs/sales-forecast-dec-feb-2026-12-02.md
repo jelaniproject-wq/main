@@ -100,3 +100,12 @@ Chinese New Year 2027 is 6 Feb; ask the factory their closing/reopening dates an
 
 ## Money Map (2 Dec)
 Dashboard: https://claude.ai/artifact/DtQdJLwXXCab6V1ew9NGrL (live Shopify sales + plan files). 2027 plan raised to **$162k** (Jan–Jun $72k, Jul–Dec $90k, Jelani's view); goal line stays $150k. FY 2026–27 so far (to 2 Dec): $64.6k net sales, 675 orders, ~$19.4k est. profit.
+
+## Iris quote received (3 Dec) — new factory (Guangzhou Tong Yao Fashion), PI-JEL-2601
+- JL26-T01-IRS Scout cut top: 100 pcs (XS 20 · S 44 · M 28 · L 8) at US$8.10 = US$810
+- JL26-B01-IRS Scout cut bottom: 100 pcs (XS 21 · S 49 · M 26 · L 4) at US$8.00 = US$800
+- Fabric: shell 80% recycled polyamide / 20% elastane; lining 85/15 (top), 92/8 (bottom) recycled polyamide/elastane
+- **Total US$1,610** (FOB, shipping extra). **30% deposit US$483** (~A$745), balance US$1,127 (~A$1,735) + shipping (~A$330–500 est.).
+- Landed ≈ US$18.25/set ≈ **A$28/set** (old factory ~A$25). Whole order ≈ A$2,800–3,000.
+- Pricing: $160–165 a set keeps landed cost ~19% of the ex-GST price. Recycled fabric: tag `recycled`/`sustainable` (Sustainable Swim collection); keep the fabric certificates to back the claim.
+- Before paying: invoice date shows 26/Aug/26 and our address/phone are blank (fix for customs); confirm the bank details with Elaine by phone/WhatsApp before the first payment.
