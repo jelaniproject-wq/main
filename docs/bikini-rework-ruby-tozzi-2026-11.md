@@ -123,3 +123,6 @@ Source: docs/financial-plan-2026-10-28.md and docs/2027-vision-roadmap.md on bra
 
 ## Finance update (3 Dec 2026, Nat)
 - Shopify Capital now expected to be **paid off in December 2026** (earlier than the Mar-Apr estimate). The ~17% sales holdback (~$1,600/month) is freed from January, which helps with the mid-Jan bulk deposit and could bring the Ruby Block 2 decision forward. Fresh Capital is available as a backup for the deposit.
+
+## Cost tracker (4 Dec 2026)
+Monday board **JELANI Production & Costs** (id 5032798787, private, not shared with Ruby): one row per sample/bulk order with supplier, PI, qty, unit cost, total, paid, date paid, still owing, next payment due, shipping. Amounts in USD except Ruby's fees (AUD).
