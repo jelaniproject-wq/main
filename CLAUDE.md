@@ -127,6 +127,7 @@ Goal: stay ahead of Bersama, CMNTY GRDN and Casa La Sola on design and content. 
 - Weekly report contents:
 
 ## Working agreements (from Jelani)
+- **Message drafts:** whenever Nat asks for a change to a drafted email/message, always send the WHOLE message again, ready to copy (not just the changed part).
 - **Memory:** anything Claude recommends or Jelani asks for gets saved in this repo (CLAUDE.md for standing rules and facts, `docs/` for plans and reports).
 - **Task tracking:** anything not finished in a conversation becomes an item on the Monday board **JELANI To-Do** (id `5031836014`, workspace "Main workspace").
   - Columns: Status, Notes, Area (Revenue/Launch/Website/Admin/Content/...), Size (time estimate), Who (You / Claude → You / You + Claude).
