@@ -109,3 +109,6 @@ Dashboard: https://claude.ai/artifact/DtQdJLwXXCab6V1ew9NGrL (live Shopify sales
 - Landed ≈ US$18.25/set ≈ **A$28/set** (old factory ~A$25). Whole order ≈ A$2,800–3,000.
 - Pricing: $160–165 a set keeps landed cost ~19% of the ex-GST price. Recycled fabric: tag `recycled`/`sustainable` (Sustainable Swim collection); keep the fabric certificates to back the claim.
 - Before paying: invoice date shows 26/Aug/26 and our address/phone are blank (fix for customs); confirm the bank details with Elaine by phone/WhatsApp before the first payment.
+
+## 7 Dec
+Main $1,946 before the Tax transfer ($169.40) → ~$1,777. Iris deposit to Elaine already paid (Jelani). Shoot: hold payment until Icy launch payouts (~11–14 Dec) or ask for 14-day terms. Daniel after that.
