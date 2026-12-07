@@ -112,3 +112,5 @@ Dashboard: https://claude.ai/artifact/DtQdJLwXXCab6V1ew9NGrL (live Shopify sales
 
 ## 7 Dec
 Main $1,946 before the Tax transfer ($169.40) → ~$1,777. Iris deposit to Elaine already paid (Jelani). Shoot: hold payment until Icy launch payouts (~11–14 Dec) or ask for 14-day terms. Daniel after that.
+
+**Iris deposit paid 4 Dec: US$290.35** (30% = US$483 less US$192.65 sample credit; ~A$447). Balance **US$1,127** due when bulk finishes (~25 Jan) + ~US$200 DHL → ~A$2,040 late Jan; Iris lands ~early Feb. (From the Ruby Tozzi chat / Monday Production & Costs board.)
