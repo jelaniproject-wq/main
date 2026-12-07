@@ -67,7 +67,7 @@ Your draft:
 **My recommendation: keep it exactly like that and don't discount the bikinis.** The gem is already the incentive (worth $20–$50). Discounting the bikini as well would give away margin and undercut the "worth the money, not Shein" positioning, right at launch.
 
 Things to decide with Ali:
-- **Who covers the gap.** If Ali charges you her normal price, 5 free gems = 5 × $50 = **$250**, and every $30 gem = **$20** you top up. Agree whether Jelani pays her a flat fee, splits it, or Ali counts it as marketing for her too.
+- **Agreed:** Jelani covers the 5 free gems (at Ali's normal price, ~$250 if $50). Gems with a bikini are at Ali's discounted price, paid by the customer, and Jelani doesn't cover any difference. Still to confirm: her discounted price and her normal price.
 - **Capacity.** If a gem takes ~15 min, a 3-hour window fits about **12 gems**. Decide whether the $50 walk-ins only get leftover slots, so bikini buyers always come first.
 - **How "first 5" is tracked.** Use the POS order number: the first 5 event orders containing a bikini. Hand each buyer a gem token or card.
 - Optional: open a **pre-booking list** (Instagram DMs or a simple form) for gem slots, to build hype and stop a crush.
