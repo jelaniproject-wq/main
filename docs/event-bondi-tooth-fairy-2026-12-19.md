@@ -1,6 +1,6 @@
 # Bondi Tooth Fairy x JELANI THE LABEL: bikini launch pop-up
 
-**When:** Saturday 19 December 2026, morning (proposed 9am–1pm, to be confirmed)
+**When:** Saturday 19 December 2026, 9am–12pm
 **Where:** Bondi Green Roof
 **Why:** to celebrate the new bikini launch. Tooth gems by Ali (Bondi Tooth Fairy), a DJ set from Bella, matcha from More Matcha.
 **Time left:** 12 days from Mon 7 Dec. Anything needing a permit or a supplier booking has to be done **this week**.
@@ -68,7 +68,7 @@ Your draft:
 
 Things to decide with Ali:
 - **Who covers the gap.** If Ali charges you her normal price, 5 free gems = 5 × $50 = **$250**, and every $30 gem = **$20** you top up. Agree whether Jelani pays her a flat fee, splits it, or Ali counts it as marketing for her too.
-- **Capacity.** If a gem takes ~15 min, a 4-hour window fits about **15–16 gems**. Decide whether the $50 walk-ins only get leftover slots, so bikini buyers always come first.
+- **Capacity.** If a gem takes ~15 min, a 3-hour window fits about **12 gems**. Decide whether the $50 walk-ins only get leftover slots, so bikini buyers always come first.
 - **How "first 5" is tracked.** Use the POS order number: the first 5 event orders containing a bikini. Hand each buyer a gem token or card.
 - Optional: open a **pre-booking list** (Instagram DMs or a simple form) for gem slots, to build hype and stop a crush.
 
