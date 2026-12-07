@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Bondi Tooth Fairy x Jelani: Event Plan</title>
+<style>
+@page { size: A4; margin: 0; }
+:root{
+  --ink:#2a1a17; --soft:#6b5a55; --cream:#f7f0e6; --paper:#fffaf3;
+  --wine:#6e1f2a; --red:#a3352f; --blush:#ecd3c8; --sage:#c9cfb4; --line:#e3d6c6;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,sans-serif;color:var(--ink);font-size:10pt;line-height:1.4;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;height:297mm;padding:16mm 15mm 14mm;background:var(--paper);position:relative;overflow:hidden;page-break-after:always;display:flex;flex-direction:column}
+.page:last-child{page-break-after:auto}
+.serif{font-family:Caladea,serif}
+h1{font-family:Caladea,serif;font-weight:400;font-size:42pt;line-height:1;letter-spacing:-.5px}
+h2{font-family:Caladea,serif;font-weight:400;font-size:26pt;line-height:1.05;color:var(--wine);margin-bottom:2mm}
+h3{font-size:8pt;letter-spacing:.14em;text-transform:uppercase;color:var(--red);font-weight:600;margin-bottom:2mm}
+.kicker{font-size:8pt;letter-spacing:.2em;text-transform:uppercase;color:var(--soft);margin-bottom:3mm}
+.lede{font-family:Caladea,serif;font-style:italic;font-size:12.5pt;color:var(--soft);margin-bottom:6mm}
+.foot{position:absolute;bottom:7mm;left:15mm;right:15mm;display:flex;justify-content:space-between;font-size:7pt;letter-spacing:.15em;text-transform:uppercase;color:var(--soft)}
+.grid{display:grid;gap:4mm}
+.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:1fr 1fr 1fr}.g4{grid-template-columns:repeat(4,1fr)}
+.card{background:#fff;border:1px solid var(--line);border-radius:3mm;padding:4mm}
+.card.wine{background:var(--wine);color:var(--cream);border:none}
+.card.blush{background:var(--blush);border:none}
+.card.sage{background:var(--sage);border:none}
+.card.cream{background:var(--cream);border:none}
+.big{font-family:Caladea,serif;font-size:30pt;line-height:1}
+.small{font-size:8.5pt;color:var(--soft)}
+.wine .small{color:#e8cfc7}
+ul.clean{list-style:none}
+ul.clean li{padding:1.1mm 0 1.1mm 5mm;position:relative}
+ul.clean li:before{content:"";position:absolute;left:0;top:2.6mm;width:1.6mm;height:1.6mm;border-radius:50%;background:var(--red)}
+.check{display:flex;gap:3mm;align-items:flex-start;padding:2.6mm 0;border-bottom:1px solid var(--line)}
+.check:last-child{border-bottom:none}
+.box{flex:none;width:4.5mm;height:4.5mm;border:1.4px solid var(--wine);border-radius:1mm;margin-top:.4mm}
+.check .t{flex:1}
+.check b{font-weight:600}
+.due{flex:none;font-size:7.5pt;font-weight:600;color:#fff;background:var(--red);border-radius:5mm;padding:.6mm 2.4mm;white-space:nowrap}
+.due.later{background:var(--soft)}
+.who{flex:none;font-size:7.5pt;color:var(--wine);border:1px solid var(--wine);border-radius:5mm;padding:.5mm 2.2mm;white-space:nowrap}
+.name{border-bottom:1px dashed var(--soft);height:6mm;margin-top:1.5mm}
+table{width:100%;border-collapse:collapse;font-size:9pt}
+th{text-align:left;font-size:7.5pt;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);font-weight:600;padding:1.8mm 2mm;border-bottom:1.5px solid var(--wine)}
+td{padding:2.1mm 2mm;border-bottom:1px solid var(--line);vertical-align:top}
+td.blank{border-bottom:1px solid var(--line);color:transparent}
+.pill{display:inline-block;font-size:7.5pt;padding:.4mm 2mm;border-radius:4mm;background:var(--blush);color:var(--wine);font-weight:600}
+/* timeline */
+.tl{display:flex;justify-content:space-between;position:relative;margin:4mm 0 2mm}
+.tl:before{content:"";position:absolute;left:4mm;right:4mm;top:3.2mm;height:1.5px;background:var(--wine)}
+.tl .s{position:relative;width:15%;text-align:center}
+.tl .dot{width:6.5mm;height:6.5mm;border-radius:50%;background:var(--paper);border:1.5px solid var(--wine);margin:0 auto 2mm}
+.tl .s.hot .dot{background:var(--red);border-color:var(--red)}
+.tl .d{font-weight:600;font-size:8.5pt}
+.tl .w{font-size:8pt;color:var(--soft);line-height:1.3}
+/* floor plan */
+.plan{position:relative;height:88mm;border:1.5px dashed var(--wine);border-radius:3mm;background:var(--cream)}
+.zone{position:absolute;border-radius:2.5mm;padding:2.5mm 3mm;font-size:8pt}
+.zone b{display:block;font-family:Caladea,serif;font-size:12pt;font-weight:400;margin-bottom:.5mm}
+.num{display:inline-flex;width:5mm;height:5mm;border-radius:50%;background:var(--wine);color:#fff;font-size:7.5pt;align-items:center;justify-content:center;font-weight:600;margin-right:1.5mm;vertical-align:1px}
+.cover-band{background:var(--wine);color:var(--cream);margin:-16mm -15mm 0;padding:20mm 15mm 14mm}
+.cover-band .kicker{color:#e3bfb6}
+.x{font-style:italic;color:#e3bfb6}
+.stat{text-align:left}
+.offer .price{font-family:Caladea,serif;font-size:34pt;line-height:1;color:var(--wine)}
+.offer .card{padding:5mm}
+</style></head>
+<body>
+
+<!-- PAGE 1: COVER -->
+<section class="page">
+  <div class="cover-band">
+    <div class="kicker">Event plan · Bikini launch pop-up</div>
+    <h1>Bondi Tooth Fairy<br><span class="x">x</span> Jelani The Label</h1>
+    <p class="serif" style="font-style:italic;font-size:14pt;margin-top:6mm;color:#f1dcd4">A slow, whimsical morning on the roof: tooth gems, a DJ set, matcha and the new bikinis.</p>
+  </div>
+
+  <div class="grid g3" style="margin-top:8mm">
+    <div class="card cream"><h3>When</h3><div class="big">Sat 19 Dec</div><div class="small">Morning · times TBC (proposed 9am–1pm)</div></div>
+    <div class="card cream"><h3>Where</h3><div class="big">Green Roof</div><div class="small">Bondi · confirm booking, access and power</div></div>
+    <div class="card wine"><h3 style="color:#f1c9bf">Time left</h3><div class="big">12 days</div><div class="small">From Mon 7 Dec. Book everything this week</div></div>
+  </div>
+
+  <h3 style="margin-top:9mm">Who's on the roof</h3>
+  <div class="grid g4">
+    <div class="card"><b class="serif" style="font-size:14pt;font-weight:400">Ali</b><div class="small">Bondi Tooth Fairy<br>Tooth gem station</div></div>
+    <div class="card"><b class="serif" style="font-size:14pt;font-weight:400">Bella</b><div class="small">DJ set<br><i>To confirm</i></div></div>
+    <div class="card"><b class="serif" style="font-size:14pt;font-weight:400">More Matcha</b><div class="small">Matcha in stickered cups<br><i>Cup count TBC</i></div></div>
+    <div class="card"><b class="serif" style="font-size:14pt;font-weight:400">Jelani</b><div class="small">New bikini launch<br>Selling on the spot</div></div>
+  </div>
+
+  <h3 style="margin-top:9mm">The offer</h3>
+  <div class="grid g3 offer">
+    <div class="card blush"><div class="price">Free</div><div style="margin-top:2mm"><b>Tooth gem</b> for the first 5 Jelani bikini buyers</div></div>
+    <div class="card blush"><div class="price">$30</div><div style="margin-top:2mm"><b>Tooth gem</b> with any bikini after that</div></div>
+    <div class="card cream"><div class="price">$50</div><div style="margin-top:2mm"><b>Tooth gem</b> on its own, no bikini</div></div>
+  </div>
+  <p class="small" style="margin-top:3mm"><b style="color:var(--wine)">Recommendation:</b> no extra bikini discount. The gem is the incentive, and full price keeps the "worth it, made with care" feel at launch.</p>
+
+  <div class="foot"><span>Jelani The Label</span><span>Page 1 · Overview</span></div>
+</section>
+
+<!-- PAGE 2: THIS WEEK -->
+<section class="page">
+  <div class="kicker">Page 2 · Priorities</div>
+  <h2>Lock in this week</h2>
+  <p class="lede">Everything else depends on these. Tick them off as you go.</p>
+
+  <div class="card" style="padding:2mm 5mm">
+    <div class="check"><div class="box"></div><div class="t"><b>Venue confirmed</b><br><span class="small">Time slot, bump-in and out, lift or stairs, power, shade, toilets, rain cover</span></div><span class="due">Tue 8</span></div>
+    <div class="check"><div class="box"></div><div class="t"><b>Set-up crew and driver locked in</b><br><span class="small">A van or ute, plus 2–3 people for set-up and pack-down (see page 3)</span></div><span class="due">Wed 9</span></div>
+    <div class="check"><div class="box"></div><div class="t"><b>Ali deal agreed in writing</b><br><span class="small">Who pays for the free and $30 gems, her max gems in the window, who takes payment</span></div><span class="due">Wed 9</span></div>
+    <div class="check"><div class="box"></div><div class="t"><b>Bella: yes or no, plus her gear list</b><br><span class="small">Decides whether you need a portable power station</span></div><span class="due">Wed 9</span></div>
+    <div class="check"><div class="box"></div><div class="t"><b>More Matcha cup numbers</b><br><span class="small">Free or sold? The cup count sets the sticker order</span></div><span class="due">Wed 9</span></div>
+    <div class="check"><div class="box"></div><div class="t"><b>Stickers ordered</b><br><span class="small">Both logos. Quantity = cups + 20%. Allow 3–5 business days to print</span></div><span class="due">Wed 9</span></div>
+    <div class="check"><div class="box"></div><div class="t"><b>Council check for flyering and music</b><br><span class="small">Waverley Council rules on promenade leafleting and promo staff</span></div><span class="due">Wed 9</span></div>
+    <div class="check"><div class="box"></div><div class="t"><b>Insurance</b><br><span class="small">Ali's public liability, plus whatever the venue needs from you</span></div><span class="due">Thu 10</span></div>
+    <div class="check"><div class="box"></div><div class="t"><b>Party hire booked</b><br><span class="small">Day bed, lounge, umbrella. December books out fast</span></div><span class="due">Thu 10</span></div>
+    <div class="check"><div class="box"></div><div class="t"><b>Fairy wings x 6 ordered</b></div><span class="due">Thu 10</span></div>
+  </div>
+
+  <h3 style="margin-top:8mm">Road to the day</h3>
+  <div class="tl">
+    <div class="s"><div class="dot"></div><div class="d">Wed 9</div><div class="w">Teaser collab post</div></div>
+    <div class="s"><div class="dot"></div><div class="d">Mon 14</div><div class="w">Full announcement, gem pre-booking opens</div></div>
+    <div class="s"><div class="dot"></div><div class="d">Wed 16</div><div class="w">Email to the newsletter list</div></div>
+    <div class="s"><div class="dot"></div><div class="d">Thu 17</div><div class="w">Rain call, run sheet to the team</div></div>
+    <div class="s"><div class="dot"></div><div class="d">Fri 18</div><div class="w">"See you tomorrow" story, pack the van</div></div>
+    <div class="s hot"><div class="dot"></div><div class="d">Sat 19</div><div class="w">Event, live stories, flyering</div></div>
+  </div>
+
+  <div class="foot"><span>Bondi Tooth Fairy x Jelani</span><span>Page 2 · This week</span></div>
+</section>
+
+<!-- PAGE 3: PEOPLE -->
+<section class="page">
+  <div class="kicker">Page 3 · The team</div>
+  <h2>People to lock in</h2>
+  <p class="lede">Write a name next to each role. You're the host, so don't run the queue as well.</p>
+
+  <h3>Set-up and getting things there</h3>
+  <div class="grid g3">
+    <div class="card wine"><div class="big">1–2</div><b>Driver + vehicle</b><div class="small">A van, ute or hired van. Pick-up Fri night or early Sat, and back after</div><div class="name" style="border-color:#e3bfb6"></div><div class="name" style="border-color:#e3bfb6"></div></div>
+    <div class="card blush"><div class="big">2–3</div><b>Set-up crew</b><div class="small">Arrive ~90 min before start. Carry, inflate, hang the flag, style the space</div><div class="name"></div><div class="name"></div><div class="name"></div></div>
+    <div class="card blush"><div class="big">2–3</div><b>Pack-down crew</b><div class="small">~1 hour after finish. Lock this in now, because people drift off after events</div><div class="name"></div><div class="name"></div><div class="name"></div></div>
+  </div>
+
+  <h3 style="margin-top:7mm">On the day</h3>
+  <div class="grid g4">
+    <div class="card"><div class="big">1</div><b>Till + stock</b><div class="small">Card reader, sizes, change tent</div><div class="name"></div></div>
+    <div class="card"><div class="big">1</div><b>Queue host</b><div class="small">Runs the gem waitlist and keeps the lounge going</div><div class="name"></div></div>
+    <div class="card"><div class="big">1</div><b>Content</b><div class="small">Film camera and iPhone. Candid, never posed</div><div class="name"></div></div>
+    <div class="card sage"><div class="big">4–6</div><b>Flyer fairies</b><div class="small">Bikini and wings on the promenade, 2-hour shifts</div><div class="name"></div></div>
+  </div>
+
+  <div class="grid g2" style="margin-top:7mm">
+    <div class="card cream"><h3>Confirm arrival times</h3>
+      <table><tr><th>Who</th><th>Arrives</th><th>Needs</th></tr>
+      <tr><td>Ali</td><td class="blank">.</td><td>Station set before she arrives</td></tr>
+      <tr><td>Bella</td><td class="blank">.</td><td>Power, table, shade</td></tr>
+      <tr><td>More Matcha</td><td class="blank">.</td><td>Cups and stickers</td></tr>
+      <tr><td>Flyer fairies</td><td class="blank">.</td><td>Flyers, wings, water</td></tr></table>
+    </div>
+    <div class="card cream"><h3>Look after the crew</h3>
+      <ul class="clean">
+        <li>A one-page run sheet sent the day before</li>
+        <li>Water, sunscreen and snacks on hand</li>
+        <li>A short script for the flyer fairies</li>
+        <li>A thank-you: a bikini, a gem or lunch</li>
+        <li>Total: about 8–10 people (some can overlap)</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="foot"><span>Bondi Tooth Fairy x Jelani</span><span>Page 3 · People</span></div>
+</section>
+
+<!-- PAGE 4: THE SPACE -->
+<section class="page">
+  <div class="kicker">Page 4 · The space</div>
+  <h2>How the roof comes together</h2>
+  <p class="lede">A rough layout. Keep it warm, lived-in and whimsical, with deep reds, flowers and small things.</p>
+
+  <div class="plan">
+    <div class="zone" style="left:4mm;top:4mm;width:58mm;height:38mm;background:var(--blush)"><b><span class="num">1</span>Tooth gem station</b>Day bed, umbrella, rug underneath, side table, mirror, sanitiser, price sign</div>
+    <div class="zone" style="left:66mm;top:4mm;width:46mm;height:38mm;background:var(--wine);color:var(--cream)"><b><span class="num" style="background:var(--cream);color:var(--wine)">2</span>DJ · Bella</b>Table, shade over the gear, power</div>
+    <div class="zone" style="left:116mm;top:4mm;width:60mm;height:38mm;background:var(--sage)"><b><span class="num">3</span>More Matcha</b>Stickered cups, bin nearby</div>
+    <div class="zone" style="left:4mm;top:46mm;width:108mm;height:38mm;background:#fff;border:1px solid var(--line)"><b><span class="num">4</span>Lounge + waiting area</b>Togo-style or inflatable lounge, rug, milk crates with flowers and bits, bubble machine, chess set, Polaroid wall, "10 gentle reminders" cards</div>
+    <div class="zone" style="left:116mm;top:46mm;width:60mm;height:38mm;background:var(--blush)"><b><span class="num">5</span>Shop + change tent</b>Rail of new bikinis, card reader, size chart, bags, privacy screen</div>
+  </div>
+  <p class="small" style="margin-top:2mm">Put the <b>white flag sign</b> at the entry, visible from the promenade.</p>
+
+  <div class="grid g3" style="margin-top:6mm">
+    <div class="card"><h3>Keep them entertained</h3><ul class="clean"><li>Numbered gem waitlist, so people can wander off</li><li>Chess or cards on the rug</li><li>Polaroid corner: snap and pin it up</li><li>Bracelet or charm table</li><li>Bubbles</li></ul></div>
+    <div class="card"><h3>Selling on the spot</h3><ul class="clean"><li>Shopify POS on your phone plus a reader</li><li>Every size of the new bikinis</li><li>Tag orders <span class="pill">event-bondi-dec26</span></li><li>First 5 bikini orders get a gem card</li><li>QR code for newsletter sign-ups</li></ul></div>
+    <div class="card"><h3>Power check</h3><ul class="clean"><li>DJ gear</li><li>Bubble machine (or battery)</li><li>Card reader and phones</li><li>Ali's lamp, if she uses one</li><li>No outlet? Hire a portable power station</li></ul></div>
+  </div>
+
+  <div class="foot"><span>Bondi Tooth Fairy x Jelani</span><span>Page 4 · Layout</span></div>
+</section>
+
+<!-- PAGE 5: GEAR + TO MAKE -->
+<section class="page">
+  <div class="kicker">Page 5 · Packing</div>
+  <h2>What to make and who's bringing what</h2>
+  <p class="lede">Every item gets a name. If nobody owns it, it won't turn up.</p>
+
+  <h3>To make</h3>
+  <div class="grid g4">
+    <div class="card blush"><b class="serif" style="font-size:13pt;font-weight:400">White flag</b><div class="small">Spray painted: JELANI x BONDI TOOTH FAIRY. Flag, pole or base, cans, stencil. Do a test run</div></div>
+    <div class="card blush"><b class="serif" style="font-size:13pt;font-weight:400">Stickers</b><div class="small">Both logos, for the matcha cups. Cups + 20%</div></div>
+    <div class="card blush"><b class="serif" style="font-size:13pt;font-weight:400">Flyers</b><div class="small">A6. "Find us on the Green Roof", with a mini map, time, offer and QR code</div></div>
+    <div class="card blush"><b class="serif" style="font-size:13pt;font-weight:400">Price board</b><div class="small">The gem offer, handwritten or chalk</div></div>
+  </div>
+
+  <h3 style="margin-top:7mm">Gear list</h3>
+  <table>
+    <tr><th style="width:34%">Item</th><th style="width:18%">Source</th><th style="width:28%">Who's bringing it</th><th>Packed</th></tr>
+    <tr><td>Day bed</td><td>Borrow / hire</td><td class="blank">.</td><td><div class="box"></div></td></tr>
+    <tr><td>Umbrella + base</td><td>Borrow / hire</td><td class="blank">.</td><td><div class="box"></div></td></tr>
+    <tr><td>Rugs x 2 (station + lounge)</td><td>Own / borrow</td><td class="blank">.</td><td><div class="box"></div></td></tr>
+    <tr><td>Togo-style or inflatable lounge + pump</td><td>Borrow / buy</td><td class="blank">.</td><td><div class="box"></div></td></tr>
+    <tr><td>Milk crates, flowers, books, film camera</td><td>Own / flower market</td><td class="blank">.</td><td><div class="box"></div></td></tr>
+    <tr><td>Bubble machine + spare mix</td><td>Buy</td><td class="blank">.</td><td><div class="box"></div></td></tr>
+    <tr><td>Flag sign + pole</td><td>Make</td><td class="blank">.</td><td><div class="box"></div></td></tr>
+    <tr><td>Bikini stock, rail, hangers, size chart</td><td>Jelani</td><td>You</td><td><div class="box"></div></td></tr>
+    <tr><td>Card reader, charged phones, cash float</td><td>Jelani</td><td>You</td><td><div class="box"></div></td></tr>
+    <tr><td>Change tent or privacy screen</td><td>Borrow / buy</td><td class="blank">.</td><td><div class="box"></div></td></tr>
+    <tr><td>Bags, tissue, thank-you cards</td><td>Jelani</td><td>You</td><td><div class="box"></div></td></tr>
+    <tr><td>Fairy wings x 6 + flyers</td><td>Buy / print</td><td class="blank">.</td><td><div class="box"></div></td></tr>
+    <tr><td>Portable power station + extension cord</td><td>Hire</td><td class="blank">.</td><td><div class="box"></div></td></tr>
+    <tr><td>Chess set, Polaroid camera + film</td><td>Own / borrow</td><td class="blank">.</td><td><div class="box"></div></td></tr>
+    <tr><td>Toolkit: gaffer tape, cable ties, scissors, trolley</td><td>Own</td><td class="blank">.</td><td><div class="box"></div></td></tr>
+    <tr><td>Water, sunscreen, snacks, bin bags</td><td>Buy</td><td class="blank">.</td><td><div class="box"></div></td></tr>
+  </table>
+
+  <div class="foot"><span>Bondi Tooth Fairy x Jelani</span><span>Page 5 · Gear</span></div>
+</section>
+
+<!-- PAGE 6: DON'T FORGET + MONEY -->
+<section class="page">
+  <div class="kicker">Page 6 · Final checks</div>
+  <h2>Don't forget</h2>
+  <p class="lede">The small things that make or break the morning.</p>
+
+  <div class="grid g3">
+    <div class="card"><h3>Sun + heat</h3><div class="small">Shade over every station. Water for the crew. Laptops overheat in the sun.</div></div>
+    <div class="card"><h3>Rain plan</h3><div class="small">Decide by Thu 17. Is there cover on the roof, or do you postpone?</div></div>
+    <div class="card"><h3>Parking</h3><div class="small">Plan a loading-zone drop-off. Bondi on a December Saturday is brutal.</div></div>
+    <div class="card"><h3>Gem rules</h3><div class="small">Ask Ali about consent forms and her policy for under-18s.</div></div>
+    <div class="card"><h3>Faces on camera</h3><div class="small">Get a verbal OK before posting anyone, especially in the gem chair.</div></div>
+    <div class="card"><h3>Music licence</h3><div class="small">Check whether the venue's licence covers a DJ.</div></div>
+    <div class="card"><h3>Clean-up</h3><div class="small">Bins and bin bags. Leave the roof spotless.</div></div>
+    <div class="card"><h3>Content</h3><div class="small">Candid moments, film and iPhone, close-ups of cups, gems and flowers. Not bikinis on the sand.</div></div>
+    <div class="card"><h3>Measure it</h3><div class="small">Event orders, gems done, new email subs and IG follows.</div></div>
+  </div>
+
+  <div class="grid g2" style="margin-top:7mm">
+    <div class="card cream">
+      <h3>The gem maths with Ali</h3>
+      <table>
+        <tr><td>5 free gems × $50</td><td style="text-align:right"><b>$250</b></td></tr>
+        <tr><td>Top-up per $30 gem</td><td style="text-align:right"><b>$20</b></td></tr>
+        <tr><td>Capacity at ~15 min a gem, 4 hours</td><td style="text-align:right"><b>~15 gems</b></td></tr>
+      </table>
+      <p class="small" style="margin-top:2mm">Agree a flat fee, a split, or shared marketing. Bikini buyers get priority slots.</p>
+    </div>
+    <div class="card cream">
+      <h3>Budget</h3>
+      <table>
+        <tr><th>Item</th><th style="text-align:right">Est.</th></tr>
+        <tr><td>Venue</td><td class="blank">.</td></tr>
+        <tr><td>Ali + Bella</td><td class="blank">.</td></tr>
+        <tr><td>Stickers, flyers, flag, wings</td><td class="blank">.</td></tr>
+        <tr><td>Hire, decor, flowers</td><td class="blank">.</td></tr>
+        <tr><td>Helpers + thank-yous</td><td class="blank">.</td></tr>
+        <tr><td><b>Total</b></td><td class="blank">.</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="card wine" style="margin-top:7mm">
+    <h3 style="color:#f1c9bf">Still to answer</h3>
+    <div class="grid g2" style="gap:2mm 6mm">
+      <div>1. Exact start and end times?</div>
+      <div>2. Which bikinis launch, and online first or at the event?</div>
+      <div>3. What's been discussed with Ali on price?</div>
+      <div>4. Is More Matcha giving the matcha away or selling it?</div>
+    </div>
+  </div>
+
+  <div class="foot"><span>Bondi Tooth Fairy x Jelani</span><span>Page 6 · Final checks</span></div>
+</section>
+
+</body></html>
