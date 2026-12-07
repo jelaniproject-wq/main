@@ -1,0 +1,216 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Jelani x Bondi Tooth Fairy</title><style>
+@page { size: A4; margin: 0; }
+:root{
+  --ink:#2a1a17; --soft:#6b5a55; --cream:#f7f0e6; --paper:#fffaf3;
+  --wine:#6e1f2a; --red:#a3352f; --blush:#ecd3c8; --sage:#c9cfb4; --line:#e3d6c6;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,sans-serif;color:var(--ink);font-size:10pt;line-height:1.4;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;height:297mm;padding:16mm 15mm 14mm;background:var(--paper);position:relative;overflow:hidden;page-break-after:always;display:flex;flex-direction:column}
+.page:last-child{page-break-after:auto}
+.serif{font-family:Caladea,serif}
+h1{font-family:Caladea,serif;font-weight:400;font-size:42pt;line-height:1;letter-spacing:-.5px}
+h2{font-family:Caladea,serif;font-weight:400;font-size:26pt;line-height:1.05;color:var(--wine);margin-bottom:2mm}
+h3{font-size:8pt;letter-spacing:.14em;text-transform:uppercase;color:var(--red);font-weight:600;margin-bottom:2mm}
+.kicker{font-size:8pt;letter-spacing:.2em;text-transform:uppercase;color:var(--soft);margin-bottom:3mm}
+.lede{font-family:Caladea,serif;font-style:italic;font-size:12.5pt;color:var(--soft);margin-bottom:6mm}
+.foot{position:absolute;bottom:7mm;left:15mm;right:15mm;display:flex;justify-content:space-between;font-size:7pt;letter-spacing:.15em;text-transform:uppercase;color:var(--soft)}
+.grid{display:grid;gap:4mm}
+.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:1fr 1fr 1fr}.g4{grid-template-columns:repeat(4,1fr)}.g5{grid-template-columns:repeat(5,1fr)}
+.card{background:#fff;border:1px solid var(--line);border-radius:3mm;padding:4mm}
+.card.wine{background:var(--wine);color:var(--cream);border:none}
+.card.blush{background:var(--blush);border:none}
+.card.sage{background:var(--sage);border:none}
+.card.cream{background:var(--cream);border:none}
+.big{font-family:Caladea,serif;font-size:30pt;line-height:1}
+.small{font-size:8.5pt;color:var(--soft)}
+.wine .small{color:#e8cfc7}
+ul.clean{list-style:none}
+ul.clean li{padding:1.1mm 0 1.1mm 5mm;position:relative}
+ul.clean li:before{content:"";position:absolute;left:0;top:2.6mm;width:1.6mm;height:1.6mm;border-radius:50%;background:var(--red)}
+.check{display:flex;gap:3mm;align-items:flex-start;padding:2.6mm 0;border-bottom:1px solid var(--line)}
+.check:last-child{border-bottom:none}
+.box{flex:none;width:4.5mm;height:4.5mm;border:1.4px solid var(--wine);border-radius:1mm;margin-top:.4mm}
+.check .t{flex:1}
+.check b{font-weight:600}
+.due{flex:none;font-size:7.5pt;font-weight:600;color:#fff;background:var(--red);border-radius:5mm;padding:.6mm 2.4mm;white-space:nowrap}
+.due.later{background:var(--soft)}
+.who{flex:none;font-size:7.5pt;color:var(--wine);border:1px solid var(--wine);border-radius:5mm;padding:.5mm 2.2mm;white-space:nowrap}
+.name{border-bottom:1px dashed var(--soft);height:6mm;margin-top:1.5mm}
+table{width:100%;border-collapse:collapse;font-size:9pt}
+th{text-align:left;font-size:7.5pt;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);font-weight:600;padding:1.8mm 2mm;border-bottom:1.5px solid var(--wine)}
+td{padding:1.8mm 2mm;border-bottom:1px solid var(--line);vertical-align:top}
+td.blank{border-bottom:1px solid var(--line);color:transparent}
+.pill{display:inline-block;font-size:7.5pt;padding:.4mm 2mm;border-radius:4mm;background:var(--blush);color:var(--wine);font-weight:600}
+/* timeline */
+.tl{display:flex;justify-content:space-between;position:relative;margin:4mm 0 2mm}
+.tl:before{content:"";position:absolute;left:4mm;right:4mm;top:3.2mm;height:1.5px;background:var(--wine)}
+.tl .s{position:relative;width:15%;text-align:center}
+.tl .dot{width:6.5mm;height:6.5mm;border-radius:50%;background:var(--paper);border:1.5px solid var(--wine);margin:0 auto 2mm}
+.tl .s.hot .dot{background:var(--red);border-color:var(--red)}
+.tl .d{font-weight:600;font-size:8.5pt}
+.tl .w{font-size:8pt;color:var(--soft);line-height:1.3}
+/* floor plan */
+.plan{position:relative;height:88mm;border:1.5px dashed var(--wine);border-radius:3mm;background:var(--cream)}
+.zone{position:absolute;border-radius:2.5mm;padding:2.5mm 3mm;font-size:8pt}
+.zone b{display:block;font-family:Caladea,serif;font-size:12pt;font-weight:400;margin-bottom:.5mm}
+.num{display:inline-flex;width:5mm;height:5mm;border-radius:50%;background:var(--wine);color:#fff;font-size:7.5pt;align-items:center;justify-content:center;font-weight:600;margin-right:1.5mm;vertical-align:1px}
+.cover-band{background:var(--wine);color:var(--cream);margin:-16mm -15mm 0;padding:20mm 15mm 14mm}
+.cover-band .kicker{color:#e3bfb6}
+.x{font-style:italic;color:#e3bfb6}
+.stat{text-align:left}
+.offer .price{font-family:Caladea,serif;font-size:34pt;line-height:1;color:var(--wine)}
+.offer .card{padding:5mm}
+</style></head><body>
+<section class="page">
+  <div class="cover-band">
+    <div class="kicker">For Ali · Bondi Tooth Fairy</div>
+    <h1>Jelani <span class="x">x</span><br>Bondi Tooth Fairy</h1>
+    <p class="serif" style="font-style:italic;font-size:14pt;margin-top:6mm;color:#f1dcd4">What we need to work out together for our bikini launch pop-up.</p>
+  </div>
+
+  <p class="serif" style="font-size:13pt;line-height:1.5;margin-top:8mm">Hi Ali, I'm so excited about this. Here's everything I think we need to work out together for Saturday 19 December. Tick, scribble or message me your answers and we can lock it all in this week.</p>
+
+  <div class="grid g3" style="margin-top:7mm">
+    <div class="card cream"><h3>When</h3><div class="big">Sat 19 Dec</div><div class="small">9am–12pm. Does that suit you?</div></div>
+    <div class="card cream"><h3>Where</h3><div class="big">Green Roof</div><div class="small">North Bondi, tucked behind the rocks. An unofficial pop-up, so we're trying our luck</div></div>
+    <div class="card cream"><h3>Weather call</h3><div class="big">Thu 17 Dec</div><div class="small">We confirm it's on before we post</div></div>
+  </div>
+
+  <h3 style="margin-top:8mm">Who's on the roof</h3>
+  <div class="grid g4">
+    <div class="card"><b class="serif" style="font-size:14pt;font-weight:400">You</b><div class="small">Tooth gem station, the heart of it</div></div>
+    <div class="card"><b class="serif" style="font-size:14pt;font-weight:400">Bella</b><div class="small">DJ set<br><i>To confirm</i></div></div>
+    <div class="card"><b class="serif" style="font-size:14pt;font-weight:400">More Matcha</b><div class="small">Free matcha in our stickered cups</div></div>
+    <div class="card"><b class="serif" style="font-size:14pt;font-weight:400">Jelani</b><div class="small">New bikinis, a lounge, bubbles, chess and a Polaroid corner</div></div>
+  </div>
+
+  <div class="card wine" style="margin-top:8mm;padding:6mm">
+    <h3 style="color:#f1c9bf">Needed today · your logo for the stickers</h3>
+    <p style="margin-bottom:3mm">I'm ordering round 50mm stickers for More Matcha's cups today, with a JELANI x BONDI TOOTH FAIRY lock-up.</p>
+    <div class="check" style="border-color:#8e3a44"><div class="box" style="border-color:#f1c9bf"></div><div class="t">Your logo as a <b>PNG with a transparent background</b>, or SVG/AI/PDF. A white and a dark version is ideal</div></div>
+    <div class="check" style="border-color:#8e3a44"><div class="box" style="border-color:#f1c9bf"></div><div class="t">How you'd like your name written: BONDI TOOTH FAIRY, Bondi Tooth Fairy, or your handle</div></div>
+    <div class="check"><div class="box" style="border-color:#f1c9bf"></div><div class="t">Approve the sticker proof when I send it, ideally the same day</div></div>
+  </div>
+
+  <div class="foot"><span>Jelani x Bondi Tooth Fairy</span><span>Page 1 · The plan</span></div>
+</section>
+
+<section class="page">
+  <div class="kicker">Page 2 · Gems and money</div>
+  <h2>The offer</h2>
+  <p class="lede">What customers get on the day.</p>
+  <div class="grid g3 offer">
+    <div class="card blush"><div class="price">Free</div><div style="margin-top:2mm"><b>Tooth gem</b> for the first 5 Jelani bikini buyers</div><div class="small" style="margin-top:2mm">Covered by Nat</div></div>
+    <div class="card blush"><div class="price">$30?</div><div style="margin-top:2mm"><b>Tooth gem</b> with any bikini after that</div><div class="small" style="margin-top:2mm">Your discounted event price, paid by the customer</div></div>
+    <div class="card cream"><div class="price">$50</div><div style="margin-top:2mm"><b>Tooth gem</b> on its own, no bikini</div><div class="small" style="margin-top:2mm">All yours</div></div>
+  </div>
+
+  <div class="grid g2" style="margin-top:7mm">
+    <div class="card">
+      <h3>How the money works</h3>
+      <ul class="clean">
+        <li><b>Free gems:</b> Nat will cover the 5 free tooth gems</li>
+        <li><b>Gems with a bikini:</b> your discounted price, paid by the customer. Nat isn't covering any difference</li>
+        <li><b>Gems on their own:</b> all yours</li>
+      </ul>
+    </div>
+    <div class="card cream">
+      <h3>For you to confirm</h3>
+      <div class="check"><div class="box"></div><div class="t">Your discounted price for bikini buyers (is $30 right?)</div></div>
+      <div class="check"><div class="box"></div><div class="t">Your normal price per gem, so Nat knows what the 5 free gems will cost</div></div>
+    </div>
+  </div>
+
+  <h2 style="margin-top:9mm;font-size:20pt">Timing and how many gems</h2>
+  <div class="grid g2">
+    <div class="card wine"><div class="big">~12</div><b>gems in 3 hours</b><div class="small">If each one takes about 15 minutes. Bikini buyers get priority so nobody who's been promised a gem misses out</div></div>
+    <div class="card" style="padding:2mm 4mm">
+      <div class="check"><div class="box"></div><div class="t">Your arrival and set-up time</div></div>
+      <div class="check"><div class="box"></div><div class="t">How long one gem really takes</div></div>
+      <div class="check"><div class="box"></div><div class="t">The most gems you can comfortably do</div></div>
+      <div class="check"><div class="box"></div><div class="t">Instagram pre-bookings, or walk-up with a numbered waitlist?</div></div>
+      <div class="check"><div class="box"></div><div class="t">Do $50 walk-ins only get the slots left over?</div></div>
+    </div>
+  </div>
+
+  <div class="foot"><span>Jelani x Bondi Tooth Fairy</span><span>Page 2 · Gems and money</span></div>
+</section>
+
+<section class="page">
+  <div class="kicker">Page 3 · The day</div>
+  <h2>Your station</h2>
+  <p class="lede">There's no power or car access on the Green Roof, so everything gets carried in.</p>
+
+  <div class="grid g2">
+    <div class="card">
+      <table>
+        <tr><th>Item</th><th>Who</th></tr>
+        <tr><td>Lounger or light day bed</td><td><span class="pill">Me</span></td></tr>
+        <tr><td>Umbrella, weighted for wind</td><td><span class="pill">Me</span></td></tr>
+        <tr><td>Rug underneath</td><td><span class="pill">Me</span></td></tr>
+        <tr><td>Side table for your kit</td><td><span class="pill">Me</span> unless you have one</td></tr>
+        <tr><td>Price sign</td><td><span class="pill">Me</span></td></tr>
+        <tr><td>Mirror</td><td>?</td></tr>
+        <tr><td>Gem kit, adhesive, curing light</td><td><span class="pill" style="background:var(--sage)">You</span></td></tr>
+        <tr><td>Sanitiser, gloves, wipes</td><td><span class="pill" style="background:var(--sage)">You</span></td></tr>
+        <tr><td>Power for your light</td><td>?</td></tr>
+        <tr><td>Consent forms</td><td><span class="pill" style="background:var(--sage)">You</span></td></tr>
+      </table>
+    </div>
+    <div class="card cream" style="padding:3mm 4mm">
+      <h3>Safety and consent</h3>
+      <div class="check"><div class="box"></div><div class="t">Does your public liability cover you working outdoors?</div></div>
+      <div class="check"><div class="box"></div><div class="t">Your policy for under-18s</div></div>
+      <div class="check"><div class="box"></div><div class="t">Anything you need for hygiene outdoors (water, a bin)</div></div>
+      <div class="check"><div class="box"></div><div class="t">OK to photograph you working? We'll ask customers before posting faces</div></div>
+      <div class="check"><div class="box"></div><div class="t">Anything else you need at your station?</div></div>
+    </div>
+  </div>
+
+  <h2 style="margin-top:8mm;font-size:20pt">Payments</h2>
+  <div class="grid g2">
+    <div class="card cream"><h3>The gem card</h3><div>I sell bikinis through Shopify on my phone. Every bikini buyer gets a <b>gem card</b> from me (Free for the first 5, then the discounted price) that they hand to you.</div></div>
+    <div class="card" style="padding:2mm 4mm">
+      <div class="check"><div class="box"></div><div class="t">Do you take gem payments on your own reader, or does it all go through me and I pay you after?</div></div>
+      <div class="check"><div class="box"></div><div class="t">If we settle up after, when? (Same day works for me)</div></div>
+    </div>
+  </div>
+
+  <div class="foot"><span>Jelani x Bondi Tooth Fairy</span><span>Page 3 · Your station</span></div>
+</section>
+
+<section class="page">
+  <div class="kicker">Page 4 · Promo and next steps</div>
+  <h2>Getting the word out</h2>
+  <p class="lede">We post the full announcement once the weather looks good.</p>
+  <div class="tl">
+    <div class="s"><div class="dot"></div><div class="d">Wed 9</div><div class="w">Teaser collab post</div></div>
+    <div class="s"><div class="dot"></div><div class="d">Mon 14</div><div class="w">Full announcement</div></div>
+    <div class="s"><div class="dot"></div><div class="d">Wed 16</div><div class="w">I email my list</div></div>
+    <div class="s"><div class="dot"></div><div class="d">Thu 17</div><div class="w">Weather call, "it's on"</div></div>
+    <div class="s hot"><div class="dot"></div><div class="d">Sat 19</div><div class="w">Live stories from both of us</div></div>
+    <div class="s"><div class="dot"></div><div class="d">After</div><div class="w">Recap post with film photos</div></div>
+  </div>
+  <p class="small" style="margin-top:2mm">Happy to do collab posts? I'll draft the captions and send them to you first. Your logo goes on the flyers too, if that's OK.</p>
+
+  <div class="grid g2" style="margin-top:6mm">
+    <div class="card"><h3>If it rains</h3><div class="small">There's no cover. I'll make the call by Thu 17. Would you be free on a backup date?</div></div>
+    <div class="card"><h3>If rangers move us on</h3><div class="small">We pack up calmly and call it a day. Anyone with a gem card who missed out gets a booking with you later.</div></div>
+  </div>
+
+  <h3 style="margin-top:7mm">What to lock in, and by when</h3>
+  <div class="card" style="padding:1mm 5mm">
+    <div class="check"><div class="box"></div><div class="t">Logo files for the stickers</div><span class="due">Today</span></div>
+    <div class="check"><div class="box"></div><div class="t">Your discounted price and normal price</div><span class="due">Wed 9</span></div>
+    <div class="check"><div class="box"></div><div class="t">Times, max gems, who takes payment</div><span class="due">Wed 9</span></div>
+    <div class="check"><div class="box"></div><div class="t">Insurance confirmed</div><span class="due">Thu 10</span></div>
+    <div class="check"><div class="box"></div><div class="t">Collab captions approved</div><span class="due">Fri 11</span></div>
+    <div class="check"><div class="box"></div><div class="t">Backup date if it rains</div><span class="due">Thu 17</span></div>
+  </div>
+
+  <p class="serif" style="font-style:italic;font-size:13pt;color:var(--wine);margin-top:5mm">Thank you, angel. I can't wait for this one.</p>
+
+  <div class="foot"><span>Jelani x Bondi Tooth Fairy</span><span>Page 4 · Next steps</span></div>
+</section>
+</body></html>
