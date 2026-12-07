@@ -107,11 +107,10 @@ Lock these people in **this week**. Set-up help is the hardest to find at short 
 
 | When | What | Channel |
 |---|---|---|
-| Wed 9 Dec | Save the date / teaser (once the venue is confirmed) | IG, both accounts as a collab post |
-| Mon 14 Dec | Full announcement: offer, time, place. Open gem pre-booking | IG post and stories, collab |
-| Wed 16 Dec | Email to the newsletter list (draft in Klaviyo, you approve) | Email |
-| Fri 18 Dec | "See you tomorrow" story with a map | IG stories |
-| Sat 19 Dec | Live stories all morning, plus flyering on the promenade | IG, in person |
+| Mon 14 Dec | Teaser video: "something's coming", no date or place yet | IG / TikTok, collab with Ali |
+| Wed 16 Dec | Email to the newsletter list (draft in Klaviyo, you approve). Location TBC | Email |
+| Thu 17 Dec | Weather call. If it's on, announce: offer, date, time, location TBC | IG post and stories, collab |
+| Sat 19 Dec | Reveal the exact spot in stories, flyers on the promenade, live stories all morning | IG, in person |
 | Sun–Mon | Recap post and film photos. "Thank you, angels" | IG |
 
 ## 7. Content plan (matches the brand rules)
