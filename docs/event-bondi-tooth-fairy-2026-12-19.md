@@ -16,7 +16,6 @@
 | 3 | **Agree the deal with Ali in writing**: who pays for the 5 free gems, her rate for the $30 gems, whether she takes payment herself, her max number of gems in the window | Avoids awkwardness on the day. See section 4 | You + Ali | Wed 9 Dec |
 | 4 | **Bella: yes/no and tech list** | DJ gear needs power, so it decides whether you need a generator or battery | You | Wed 9 Dec |
 | 5 | **More Matcha: cup numbers** plus who pays and whether it's free or sold | Sets the sticker quantity | You | Wed 9 Dec |
-| 6 | **Public liability insurance**: check Ali's covers her work and whether the venue wants you insured for the event | Venues often ask for a certificate of currency | You | Thu 10 Dec |
 | 7 | **Order the stickers** (logo lock-up for matcha cups) | Print turnaround is usually 3–5 business days, plus shipping | Claude → You | Order by Wed 9 Dec |
 
 ## 2. Set-up and spaces
