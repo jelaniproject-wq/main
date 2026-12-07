@@ -153,4 +153,4 @@ Lock these people in **this week**. Set-up help is the hardest to find at short 
 1. What are the exact start and end times, and is the venue confirmed?
 2. Which bikinis are launching, and are they live online before the event or launched *at* the event?
 3. What arrangement have you discussed with Ali about pricing?
-4. Is More Matcha giving the matcha away or selling it?
+4. How many cups is More Matcha bringing? (Matcha is free, confirmed by Micah)
