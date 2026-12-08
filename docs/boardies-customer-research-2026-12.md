@@ -12,6 +12,8 @@ Result: **Non-negotiable 81% · Don't need them 19%**
 ## 2. "Feature pocket instead? No side pockets, just one pocket on the leg. Enough for keys and phone?" (shown on the cream Billabong sunburst with a leg cargo pocket)
 Result: **Yep, works 64% · Not at all 32% · I'd only surf in them 4%**
 
+**Nat's take:** I think the general consensus is: as long as there's a good back pocket or a lower-leg feature pocket, it should be fine to not have side pockets.
+
 ## 3. "Extra pocket placement" (shown on the black Billabong with red binding)
 Result: **Back/bum 55% · Side of leg 21% · Don't need one 24%**
 - "Back bum pocket. Only need the back pocket on bum." (fine with no side pockets)
@@ -26,6 +28,8 @@ Result: **Stretchy, quick-dry fabric 64% · Keep it like everyday ones 20% · Ab
 Result: **Flat band 65% · Elastic band 35%**
 - "Flat band."
 - "You don't want them looking like the Industrie boardies."
+
+**Nat's take:** flat band only. I personally don't like the elastic band, I don't think it's the Jelani vibe.
 
 ## 6. Question box: "What annoys you most about your current boardies?" (shown on the white Billabong palm print)
 - "Getting too stiff after swimming when dry."
@@ -55,9 +59,9 @@ Result: **Flat band 65% · Elastic band 35%**
 - Previous Jelani shorts sat quite flat; the pockets weren't deep enough.
 
 ## Design takeaways (Claude's read, to agree with Ruby)
-1. **Pockets:** guys want pockets, but not lots. Best fit to the feedback: mesh side pockets that drain (zipped if it's the surf version) + **one back pocket** big enough for a phone (small velcro or zip). No big cargo.
+1. **Pockets:** one good pocket is enough: a back pocket or a lower-leg feature pocket, big enough for phone + keys, secure, mesh to drain. **No side pockets needed** (Nat). No big cargo.
 2. **Fabric:** stretchy, quick-dry, stays soft when dry. Not thin. Opaque (avoid white/pale going see-through).
-3. **Waist:** **flat band**, good-quality slim drawcord, **no velcro** at the fly.
+3. **Waist:** **flat band only, no elastic waist** (Nat: not the Jelani vibe), good-quality slim drawcord, **no velcro** at the fly.
 4. **Length:** medium, around the knee. Longer is fine if the fabric is stretchy.
 5. **Look:** big plaid and larger panels were the favourites; blue or red plaid combos. Keep it clean, not baggy.
 6. **Range idea:** two versions, performance (surf) and casual.
