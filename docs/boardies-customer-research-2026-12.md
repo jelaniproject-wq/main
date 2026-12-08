@@ -28,3 +28,20 @@ Source: Nat's Instagram story polls, question box and DM replies (55 screenshots
 5. Keep the silhouette clean: wide-ish straight leg without bulk.
 
 Refs also sent: Andy Irons-era Billabong (white/navy sunburst, plaid with logo patch).
+
+## Round 2 (DMs + Ruby chat, 8 Dec)
+**More feedback**
+- Must have at least one pocket; one person suggested side + back, with the side one sitting lower on the leg.
+- Side pockets fill with water when paddling: either **zip the side pockets** or put the pocket on the back. "Zip for sure" and pockets need to be **mesh/net**.
+- Long boardies that aren't stretchy are a pain to surf in; with good fabric they're fine. Most Jelani customers won't surf in them, so longer is OK.
+- **White boardies go see-through** once worn: watch white/yellow (opaque fabric or lining).
+- Idea: two sets, one performance (surf) and one casual.
+- Loved the **big plaid** and the **larger panel** layout; any blue or red plaid combo works.
+
+**Design ideas (Ruby + Nat)**
+- Big plaid across the whole short, or a lighter/brighter colourway (baby lemon yellow + white); big logo down the side.
+- Colour ideas: rusty red, minty green, khaki, brown to anchor, pink stitching.
+- Andy Irons-style patch but with the **Jelani star**, made big, with the logo around it; e.g. khaki short with a rusty red plaid star down the leg or on the back.
+- Ruby's flats: green/white plaid short; panel-layout drafts. Red tartan armchair as a pattern ref.
+
+**Updated pocket spec (Claude's read):** zipped mesh side pockets (or mesh side pockets placed lower) + one back pocket. Keep it clean.
