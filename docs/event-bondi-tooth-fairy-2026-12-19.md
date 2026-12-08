@@ -13,7 +13,7 @@
 |---|---|---|---|---|
 | 1 | **Confirm the venue booking** with Bondi Green Roof: time slot, bump-in/out, power, shade, toilets, rain plan | Everything else depends on it | You | Tue 8 Dec |
 | 2 | **Check with Waverley Council** about flyering on the promenade, amplified music and promo staff | Bondi is tightly managed. Unapproved leafleting can get moved on or fined. If the venue's private, music is the venue's call | You | Wed 9 Dec |
-| 3 | **Agree the deal with Ali in writing**: who pays for the 5 free gems, her rate for the $30 gems, whether she takes payment herself, her max number of gems in the window | Avoids awkwardness on the day. See section 4 | You + Ali | Wed 9 Dec |
+| 3 | **Agree the deal with Ali in writing**: who pays for the 5 free gems, her rate for the $40 gems, whether she takes payment herself, her max number of gems in the window | Avoids awkwardness on the day. See section 4 | You + Ali | Wed 9 Dec |
 | 4 | **Bella: yes/no and tech list** | DJ gear needs power, so it decides whether you need a generator or battery | You | Wed 9 Dec |
 | 5 | **More Matcha: cup numbers** plus who pays and whether it's free or sold | Sets the sticker quantity | You | Wed 9 Dec |
 | 7 | **Order the stickers** (logo lock-up for matcha cups) | Print turnaround is usually 3–5 business days, plus shipping | Claude → You | Order by Wed 9 Dec |
@@ -60,14 +60,14 @@
 
 Your draft:
 - First 5 Jelani bikini purchases get a **free** tooth gem
-- Any bikini purchase after that gets a gem for **$30**
-- A gem without a bikini costs **$50**
+- Any bikini purchase after that gets a gem for **$40** (50% off)
+- A gem without a bikini costs **$80** (Ali's usual price)
 
-**My recommendation: keep it exactly like that and don't discount the bikinis.** The gem is already the incentive (worth $20–$50). Discounting the bikini as well would give away margin and undercut the "worth the money, not Shein" positioning, right at launch.
+**My recommendation: keep it exactly like that and don't discount the bikinis.** The gem is already the incentive (worth $40–$80). Discounting the bikini as well would give away margin and undercut the "worth the money, not Shein" positioning, right at launch.
 
 Things to decide with Ali:
-- **Agreed:** Jelani covers the 5 free gems (at Ali's normal price, ~$250 if $50). Gems with a bikini are at Ali's discounted price, paid by the customer, and Jelani doesn't cover any difference. Still to confirm: her discounted price and her normal price.
-- **Capacity.** If a gem takes ~15 min, a 3-hour window fits about **12 gems**. Decide whether the $50 walk-ins only get leftover slots, so bikini buyers always come first.
+- **Agreed:** Jelani covers the 5 free gems (5 × $80 = $400). Gems with a bikini are $40 (50% off), paid by the customer to Ali, and Jelani doesn't cover any difference.
+- **Capacity.** If a gem takes ~15 min, a 3-hour window fits about **12 gems**. Decide whether the $80 walk-ins only get leftover slots, so bikini buyers always come first.
 - **How "first 5" is tracked.** Use the POS order number: the first 5 event orders containing a bikini. Hand each buyer a gem token or card.
 - Optional: open a **pre-booking list** (Instagram DMs or a simple form) for gem slots, to build hype and stop a crush.
 
@@ -135,7 +135,7 @@ Lock these people in **this week**. Set-up help is the hardest to find at short 
 | Item | Estimate (AUD) | Actual |
 |---|---|---|
 | Venue | | |
-| Ali (free and part-paid gems) | up to ~$250 + $20/gem | |
+| Ali (free and part-paid gems) | $400 (5 free gems) | |
 | Bella | | |
 | Matcha | | |
 | Stickers | | |
@@ -152,3 +152,9 @@ Lock these people in **this week**. Set-up help is the hardest to find at short 
 2. Which bikinis are launching, and are they live online before the event or launched *at* the event?
 3. What arrangement have you discussed with Ali about pricing?
 4. How many cups is More Matcha bringing? (Matcha is free, confirmed by Micah)
+
+## Menu at the event (prices from Shopify, 8 Dec 2026)
+- Icy Top $80 · Icy Bottoms $72 · Icy set $152 (both products are still DRAFT)
+- Tooth gem $80 · with any bikini $40 (50% off) · first 5 bikini buyers free
+- Matcha free (More Matcha, 100–150 cups)
+- Eliza is designing the flyers and menu
