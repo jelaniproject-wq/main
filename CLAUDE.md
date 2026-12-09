@@ -42,6 +42,7 @@ Never tell the user something isn't on the list without checking all three.
 4. Bulk changes (>5 items) get a preview table first.
 5. Never write customer personal data (names, emails, addresses) into repo files.
 6. Never send anything to customers. Draft only.
+7. **Never suggest sending half a bikini** (a top without its bottoms or vice versa) to a customer, gift or giveaway winner. Full sets only. If one piece is missing, hold the whole set and offer: swap to a full set in stock, wait for restock, or refund.
 
 ## Brand (TODO: fill from interview)
 - Story / mission: Natalia had the idea (her "epiphany") and started working on JELANI in 2020; it launched in June 2021. Say "six years ago it started" for the origin, "five years building/running" for the business. Built around connection, community and creativity.
