@@ -187,3 +187,10 @@ Critical path: Icy's 4 Micro prints + Ruby's Pantones + trims sourcing must land
 - **4 Dec:** JL27-B01 Mini swim short tech pack ready; forwarded to Elaine for 1 x proto, size S (colour: dark grey to match halter, confirm with Ruby).
 - **Elaine (4 Dec):** protos were agreed in black; overdye to our colours = RMB400/colour x 2 = RMB800 (~US$120), lead time 10 days (no similar colour in stock). Delivery: order confirmed after PP approval = mid-April delivery; order confirmed on proto = end of March. Silicone label: needs a physical sample + .ai file to size it.
 - **Silicone label (Ruby):** a physical sample needs a mould (surcharge), and the size is fixed once the mould is made. Ask Elaine for a **computer mock-up** first, then approve before the mould/physical sample. Ask the mould cost.
+
+## 12 Dec 2026: Scout iris bulk strap colour
+- Becky (TY) said the strap is stock fabric and the bulk is a different lot, so the colour is slightly off. She then said "will arrange over dying".
+- Elaine asked Nat to confirm: shell = final PP (yes), lining = final PP (yes), strap = final PP colour, noting the shell is printed and the strap overdyed, so there may be some shading.
+- Ruby: the strap is approved as per the last PP, but the bulk stock strap colour is too different. Ask TY to check other stock rolls for a closer match (Ruby says stock fabric can't usually be overdyed).
+- Nat's reply to Elaine: shell and lining confirmed. Strap must match the PP: check other rolls first, otherwise overdye. Send a photo of the strap next to the PP before bulk. Slight shading is OK.
+- Heat press: Nat wants to keep the oxblood on iris as a detail and make it consistent across the big collection later (Ruby floated black heat transfer for all swim).
