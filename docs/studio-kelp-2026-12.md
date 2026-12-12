@@ -8,3 +8,5 @@ Room at the entrance of 1/16 Campbell Parade, Bondi Beach. Agreement reviewed 12
 - **Deposit confirmed $885** by Kelp (12 Dec); the agreement's "$837.00" is a typo. Get it corrected or initialled on the signed copy.
 - Also: take photos of the room on day 1 (for the deposit); check insurance covers stock and contents at the new address, and public liability if customers visit; update the business address with the bank/ATO/Shopify if it becomes the return address.
 - Money Map: running costs now $2,650/month from Dec 2026 (was $2,150).
+
+**12 Dec:** both invoices paid ($582 Dec rent + $885 deposit = $1,467). Recurring $885 set up for the 1st of each month (from 1 Jan 2027). Agreement signed.
