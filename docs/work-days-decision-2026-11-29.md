@@ -75,3 +75,10 @@ See the chat on 29 Nov.
 - **Parts that may not need JobSeeker:** Business Health Checks, business advice sessions, and Small Business Coaching (18+, includes $300 for business expenses) for new or micro businesses (up to 4 employees) the provider assesses as viable. Worth asking a local SEA provider.
 - Also free: Business Connect NSW advisers; Small Business Debt Helpline (1800 413 828) for the Amex.
 Sources: dewr.gov.au/self-employment-assistance; workforceaustralia.gov.au (small businesses → self-employment assistance); DSS Social Security Guide 3.11.3.70.
+
+## Check before the Kath chat (14 Dec)
+- December sales so far (Shopify, paid orders): 1–6 Dec ~$3,280 collected, 7–13 Dec ~$3,260 → ~$2,700/week net. **On track** (target $2,000+/week).
+- Icy: 14 paid sets in the first 4 days; XS nearly gone.
+- New since the plan: Bondi studio, ~$115/week more (~$500/month) from 12 Dec, so Jelani's room to pay ~$500/month from Feb is tighter.
+- Still to confirm: Daniel's $2,000 paid, Capital fully repaid, Main balance after the studio, Amex balance.
+- **Verdict: go.** Ask Kath for 4/3 from February as part of the 12-month review. Ask ~$435/day; walk away below ~$400/day. If she offers only pro rata with no workload cut, ask for a 1 March start instead, to give Jelani's January–February sales (restock + Iris) time to cover the gap.
