@@ -11,9 +11,11 @@ Shopify just before zeroing. Use them to restore stock if the pieces come back, 
 | Georgia Hoodie – Unisex | 8 | 10 | 5 | – | 23 |
 | Billie Jersey – Unisex | 8 | 11 | 10 | – | 29 |
 | Funnel Neck Bomber Jacket | 5 | 0 | 10 | 8 | 23 |
-| **Total** | | | | | **159** |
+| Stevie Hoodie – Unisex | 35 | 29 | 2 | – | 66 |
+| Stevie Tracksuit Pants – Unisex | 23 | 24 | 2 | – | 49 |
+| **Total** | | | | | **274** |
 
-Stevie Hoodie and Stevie Tracksuit Pants were **not** changed. They are still in stock and on sale.
+The Stevie pieces were added later the same day, at Natalia's request.
 
 ## Heavy Weight Black Tee duplicate merged (same day)
 - Kept: `/products/heavy-weight-black-tee` (men's photo). Added the women's photo as image #2 and added it to the WOMEN collection.
