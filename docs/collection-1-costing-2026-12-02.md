@@ -88,3 +88,14 @@ Unsold stock in the base case (~40 sets + 10 boardies) isn't lost: it stays on t
 - Ruby checks the samples against the originals (fit, sizing, finishing). Chance to fix Darcy running small on purpose.
 - If they match and the price works, the April/May restock comes from Elaine, and classics move to ~$160. Otherwise the restock stays with the old factory and the switch moves to the second half.
 - Old factory stays the backup. Ask Elaine about her CNY closure: samples need to be back by ~mid-Feb to order in time for April.
+
+## Post-CNY classics order: invoice YF261239 (Hangzhou Fuyang Yifeng, 16 Dec 2026)
+| Line | Sizes | Qty | US$/set | Total |
+|---|---|---|---|---|
+| Repreve, dyed strings (style not named on invoice) | S 50 · M 50 | 100 | 12.50 | 1,250 |
+| Scout top + bottoms | XS 25 · S 50 · M 15 (each) | 80 (?) | 12.00 | 960 |
+| Printed (as picture) | XS 25 · S 25 | 50 | 12.80 | 640 |
+| **230 sets** + air shipping door to door, tax free $457 | | | | **US$3,307** (~A$5,100–5,250) |
+- 40 days after payment. ~A$22/set landed, cheaper than the Jan restock (~A$25).
+- Invoice checks: Scout sizes add to 90 but qty says 80; name the style on line 1; delivery address still says Maroubra (change to the Bondi Beach studio if that's where stock goes).
+- Capital question (17 Dec): recommendation is **no Capital**. The stock is for after CNY, so it doesn't need to be paid before Christmas. Pay ~mid-Jan from Dec–Jan sales (Icy, pre-orders, restock); lands ~March, before Collection 1 (late April). Capital would cost ~$600 in fees and take 17% of payouts through Feb–Apr, the same months the Collection 1 stock fund needs to grow. Ask the factory: if paid by ~15 Jan, when does it ship? Could they take a 30% deposit now?
