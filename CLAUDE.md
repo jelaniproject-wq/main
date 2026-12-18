@@ -52,6 +52,9 @@ Never tell the user something isn't on the list without checking all three.
   - Fonts: **Neue Haas Grotesk** for everything (headings bold, tight tracking; body light). Free fallback: **Inter**. Accent: **Reenie Beanie** (handwritten), sparingly.
   - Colours: Off-Cream `#FCFAF0` · Rust Brown `#B23D2E` (hero) · Olive `#8C8532` · Dusty Blue `#A3B0D4` · Blush Pink `#F9DFE4` (text on dark/imagery, logo) · Soft Yellow `#F6DE7C` · Sage Beige `#BCC49E`.
   - Instagram grid: full-bleed candid photos, minimal text. Logo = script "jelani" wordmark file, never retyped.
+  - **Typesetting (designer's eye):** never leave one word alone on the last line (no orphans/widows). Keep names and phrases together
+    (e.g. `Bondi&nbsp;Tooth&nbsp;Fairy`, `More&nbsp;Matcha`, `Camo&nbsp;Hats`). In emails and graphics, set line breaks on purpose so lines
+    are balanced and break at natural phrases, then check at phone width (360–430px) before showing her.
 
 ## Products (TODO)
 - Core categories & hero products:
