@@ -50,3 +50,6 @@ Preview: Pre-orders ship from 6 February
 
 ## 5. Icy launch check (10–11 Dec)
 6 sets sold in the first ~15 hours (XS 1, S 3, M 2 tops). Shopify stock now: tops XS 7 · S 47 · M 21 · L 9; bottoms XS 9 · S 46 · M 23 · L 8 (~85 sets left). Bridge order rule: ~30+ sets by ~17 Dec.
+
+## TBC15 (Two Broke Chicks subscriber cheat sheet), updated 21 Dec
+Reused the old expired TBC15 code: 15% off entire order, one use per customer, no combining. **Scheduled 26 Dec 2026 12:00am – 31 Jan 2027 11:59pm AEDT.** T&Cs submitted to TBC by Jelani.
