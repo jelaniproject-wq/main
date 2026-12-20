@@ -114,3 +114,9 @@ Dashboard: https://claude.ai/artifact/DtQdJLwXXCab6V1ew9NGrL (live Shopify sales
 Main $1,946 before the Tax transfer ($169.40) → ~$1,777. Iris deposit to Elaine already paid (Jelani). Shoot: hold payment until Icy launch payouts (~11–14 Dec) or ask for 14-day terms. Daniel after that.
 
 **Iris deposit paid 4 Dec: US$290.35** (30% = US$483 less US$192.65 sample credit; ~A$447). Balance **US$1,127** due when bulk finishes (~25 Jan) + ~US$200 DHL → ~A$2,040 late Jan; Iris lands ~early Feb. (From the Ruby Tozzi chat / Monday Production & Costs board.)
+
+## 21 Dec: cash hump over Christmas
+- Main ~$0 after the classics deposit. Emma ($1,000) paid from Jelani's personal account: record as an owner loan to the business in Xero, repay from business ~mid-Feb.
+- Daniel's last $2,000 → **$500/week of his rent while he's away** (4 weeks).
+- Rough week-by-week (est.): w/c 21 Dec in ~$2,500, out ~$1,100 → ~$1,400 · w/c 28 Dec in ~$2,500 (Boxing Day, TBC15; payouts slowed by public holidays), out rent $885 + Amex min $375 + Daniel $500 + Meta → ~$1,800 · 4–31 Jan in ~$12,000, out ~$10,000 (Daniel, Meta, bills, tax, restock shipping $710, Iris $2,040, classics $2,650) → ~$3,800 end Jan.
+- Recommendation: **no Capital** (a $3k offer costs ~$360 and takes 17% of January payouts, right when the late-Jan stock balances are due). Instead: cut Meta over Christmas week, skip one tax transfer if needed (catch up in Jan; BAS due 28 Feb), start Daniel's $500s from his departure date. Decision point **30 Dec**: if Main is under ~$1,300 before rent + Amex, take the smallest Capital offer that covers the gap.
