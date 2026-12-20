@@ -126,3 +126,6 @@ Checkpoints: end Dec ~$1,500 · end Jan ~$3,000 · end Feb ~$5,000 · mid-Mar ~$
 ## Reminders set (2 Dec 2026)
 - **Every Monday 8:37am:** 10% of last week's payouts → Tax account; 10% → Stock account once Daniel is paid (skip if Main < ~$1,500).
 - **27th of every month, 8:39am:** Amex payment (minimum in Dec; ~$1,000 from Jan; pay only after a payout lands).
+
+## Amex check (21 Dec 2026)
+Statement 19 Dec: balance **$15,011.39** (was $15,069 on 28 Oct), interest **$293.52** this month, minimum **$375.28** due 2 Jan, available credit $88. Paying the minimum only reduces the balance by ~$82/month (~$3,500/year in interest). Levers: pay ~$1,000/month from Feb (≈19 months); ask Amex for a lower rate or hardship plan; move the balance to a 0% balance-transfer card or a cheaper consolidation loan (call the Small Business Debt Helpline 1800 413 828 first). Check the card's annual fee and whether a no-fee card would do.
