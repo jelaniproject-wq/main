@@ -75,6 +75,15 @@ You are the operating assistant for **JELANI THE LABEL**, an Australian fashion 
 - $0 orders around the restock are collab/gifting orders created through Claude. They're intentional, so don't flag them.
 - Fit note for copy: true to size, cheeky cuts, adjustable ties so it's easy to size up or down. Size guide on every product page.
 
+## Meta ads setup (via the Windsor.ai connector)
+- Pre-order campaign `JTL_PREORDER_RESTOCK_JAN27` created 30 Dec 2026, paused, ad set budgets (no CBO):
+  - `PO_COLD_BROAD_JAN27` $30/day · `PO_COLD_LAL_JAN27` $20/day (2% LAL + 1% LAL of purchasers) · `PO_WARM_RT_JAN27` $20/day (Advantage+ audience OFF)
+  - Cold ad sets exclude 001/002/003 and purchasers (`LAL_1%_AU_Purchasers-Klaviyo` is the purchaser list itself, not a lookalike; 009).
+- Every AU ad set needs the `AUSTRALIA_UNIVERSAL` declaration with the verified advertiser (beneficiary + payer) that the ICY ad sets use.
+- On every ad: Format display options = Single media only; Website highlights, Multi-advertiser ads and catalogue items off.
+- Best creatives so far: ohwell_bikini (cold), July haul, Scout reviews and restock unboxing (warm). Darcy on-body converted poorly in Oct only because Darcy was Small-only.
+- Scout fabric is made from recycled materials (say "recycled", never "recyclable").
+
 ## Known store issues (found 2026-10-08, not yet actioned)
 - Negative stock: *Flowers In The Jungle – Top* (draft), *Cherry On Top – Adjustable Bikini Top*
 - Duplicate product title: *Heavy Weight Black Tee* (x2)
